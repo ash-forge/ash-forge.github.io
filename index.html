@@ -225,6 +225,17 @@
             align-items: center;
         }
 
+        .hero-left,
+        .hero-right,
+        .feature-content,
+        .feature-visual,
+        .terminal,
+        .card,
+        .install-box {
+            min-width: 0;
+            max-width: 100%;
+        }
+
         .hero-tag {
             display: inline-flex;
             align-items: center;
@@ -835,6 +846,9 @@
         @media (max-width: 480px) {
             .metrics-strip { grid-template-columns: 1fr; }
             .logo span { display: none; }
+            .hero-tag { font-size: 0.76rem; padding: 0.36rem 0.8rem; }
+            .terminal-body { font-size: 0.72rem; padding: 0.95rem; }
+            .cta-group .btn { width: 100%; }
         }
     </style>
 </head>
@@ -906,13 +920,13 @@
                                 <span class="terminal-prompt">haven$</span>
                                 <span class="terminal-cmd">Start_Haven_Suite.bat</span>
                             </div>
-                            <div class="terminal-output">[haven-cpp]      <span class="t-green">ONLINE</span>  http://127.0.0.1:11436 · AVX2/CUDA · 64-bit .hmb vault
-[haven-diffusion]<span class="t-green">ONLINE</span>  http://127.0.0.1:1235  · SD1.5/SDXL/FLUX + Multi-LoRA
-[haven-server-cs]<span class="t-cyan">LISTENING</span> :18799 (Web UI · OpenAI /v1/* · Voice · Hybrid RAG)
-[mesh-vpn]       <span class="t-amber">LOCKED</span>  NetBird wt0 (100.95.198.162) + 127.0.0.1 · 6 peers
-[agy-subsystem]  <span class="t-violet">ACTIVE</span>  8 grouped models (20 variants) · standby sleep
-[whatsapp]       <span class="t-green">READY</span>   Meta Cloud API + in-Admin Baileys QR Bridge
-[grid-master]    <span class="t-cyan">CLUSTER</span> Worker-Office joined (RTX 4090 24GB · 0-drop ch)</div>
+                            <div class="terminal-output">[haven-cpp]        <span class="t-green">ONLINE</span>    http://127.0.0.1:11436 · AVX2/CUDA · 64-bit .hmb
+[haven-diffusion]  <span class="t-green">ONLINE</span>    http://127.0.0.1:1235  · SD1.5/SDXL/FLUX + LoRA
+[haven-server-cs]  <span class="t-cyan">LISTENING</span> :18799 (Web UI · OpenAI /v1/* · Voice · RAG)
+[mesh-vpn]         <span class="t-amber">LOCKED</span>    NetBird wt0 (100.95.198.162) + 127.0.0.1 · 6 peers
+[agy-subsystem]    <span class="t-violet">ACTIVE</span>    8 grouped models (20 variants) · standby sleep
+[whatsapp]         <span class="t-green">READY</span>     Meta Cloud API + in-Admin Baileys QR Bridge
+[grid-master]      <span class="t-cyan">CLUSTER</span>   Worker-Office joined (RTX 4090 24GB · 0-drop)</div>
                         </div>
                     </div>
                 </div>
