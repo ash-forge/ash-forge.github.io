@@ -12,7 +12,7 @@ Official web portal and first-time model builder guide for **Ash Forge** — **F
 ## Highlights
 
 - **Interactive First-Time Model Builder Guide (`#first-model`)**: Live-hydrated from GitHub `guides.json` with goal picker (Voice Model, Image/Video LoRA, From-Scratch Image Model, Custom LLM Weights), exact dataset recipes, 5 clear steps, common beginner traps, and a plain-English **Models & Weights 101** primer.
-- **Auto-Synced GitHub Releases (`assets/release-sync.js`)**: Automatically hydrates version badges, installer sizes, and direct download links across `ash-forge`, `vocal-forge`, `diffusion-forge`, `lora-forge`, `model-studio-ide`, and the connected **Haven AI Suite**.
+- **Auto-Synced GitHub Releases (`assets/release-sync.js`)**: Automatically hydrates version badges, installer sizes, and direct download links across `ash-forge`, `mind-forge`, `vocal-forge`, `diffusion-forge`, `lora-forge`, and the connected **Haven AI Suite**.
 - **Zero-Framework Static Stack**: Pure HTML/CSS/JavaScript with responsive desktop & mobile layouts (`390px`+).
 
 ## Local Preview
