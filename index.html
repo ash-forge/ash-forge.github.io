@@ -3,19 +3,19 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ash Forge — Sovereign Modular AI Ecosystem</title>
-    <meta name="description" content="Forge your AI. Your way. Sovereign, zero-Python local AI ecosystem uniting Haven AI Suite v2.1.3 (haven-server-cs, haven-cpp, haven-diffusion), Haven AI Studio for Android, ModelStudio IDE, Diffusion Forge, LoRA Forge, 64-bit HMB, Mesh VPN & Compute Grid v2.">
+    <title>Ash Forge — Sovereign AI Model Creation Studios &amp; Ecosystem</title>
+    <meta name="description" content="Forge your AI. Your way. Sovereign, zero-Python model creation studios (Vocal Forge, Diffusion Forge, LoRA Forge, ModelStudio IDE) united with the Haven AI Suite v2.1.3 runtime ecosystem (haven-server-cs, haven-cpp, haven-diffusion, Android, 64-bit HMB, Mesh VPN &amp; Compute Grid v2).">
     <meta name="theme-color" content="#8b5cf6">
     <link rel="canonical" href="https://ash-forge.com/">
     <link rel="icon" type="image/svg+xml" href="favicon.svg">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Ash Forge">
     <meta property="og:url" content="https://ash-forge.com/">
-    <meta property="og:title" content="Ash Forge — Sovereign Modular AI Ecosystem">
-    <meta property="og:description" content="Forge your AI. Your way. Haven AI Suite v2.1.3, bare-metal C++20 LLM & Diffusion engines, ModelStudio IDE v2.0.0, Diffusion Forge, LoRA Forge, Android v1.2.0, Mesh VPN & Compute Grid v2.">
+    <meta property="og:title" content="Ash Forge — Sovereign AI Model Creation Studios &amp; Ecosystem">
+    <meta property="og:description" content="Forge your AI. Your way. From-scratch Model Creation Studios (Vocal Forge, Diffusion Forge, LoRA Forge, ModelStudio IDE) + Haven AI Suite v2.1.3 bare-metal runtimes.">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Ash Forge — Sovereign Modular AI Ecosystem">
-    <meta name="twitter:description" content="Zero-Python local AI stack: Haven AI Suite v2.1.3, haven-cpp, haven-diffusion, ModelStudio IDE, Diffusion Forge, LoRA Forge, Mesh VPN & Compute Grid v2.">
+    <meta name="twitter:title" content="Ash Forge — Sovereign AI Model Creation Studios &amp; Ecosystem">
+    <meta name="twitter:description" content="Zero-Python Model Creation Studios: Vocal Forge, Diffusion Forge, LoRA Forge, ModelStudio IDE + Haven AI Suite v2.1.3 runtimes.">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -47,7 +47,7 @@
         }
 
         * { margin: 0; padding: 0; box-sizing: border-box; }
-        html { scroll-behavior: smooth; }
+        html { scroll-behavior: smooth; overflow-x: clip; }
 
         body {
             font-family: var(--font-main);
@@ -374,9 +374,12 @@
             display: flex;
             align-items: center;
             gap: 0.45rem;
+            min-width: 0;
+            overflow: hidden;
+            flex: 1;
         }
 
-        .dot { width: 11px; height: 11px; border-radius: 50%; }
+        .dot { width: 11px; height: 11px; border-radius: 50%; flex-shrink: 0; }
         .dot-red { background: #ef4444; }
         .dot-yellow { background: #f59e0b; }
         .dot-green { background: #10b981; }
@@ -504,10 +507,40 @@
             box-shadow: 0 0 16px rgba(139, 92, 246, 0.25);
         }
 
+        .grid-studios {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 1.5rem;
+            margin-bottom: 4.5rem;
+        }
+
         .grid-ecosystem {
             display: grid;
             grid-template-columns: repeat(3, minmax(0, 1fr));
             gap: 1.5rem;
+        }
+
+        .sub-header {
+            display: flex;
+            align-items: flex-end;
+            justify-content: space-between;
+            gap: 1rem;
+            flex-wrap: wrap;
+            margin-bottom: 1.75rem;
+            padding-bottom: 1rem;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .sub-header h3 {
+            font-size: clamp(1.35rem, 2.2vw, 1.75rem);
+            font-weight: 800;
+            letter-spacing: -0.025em;
+        }
+
+        .sub-header p {
+            color: var(--text-secondary);
+            font-size: 0.96rem;
+            margin-top: 0.25rem;
         }
 
         .card {
@@ -693,6 +726,204 @@
             flex-shrink: 0;
         }
 
+        /* First-Time Model Builder Guide Section */
+        .builder-section {
+            padding: 5.5rem 0 4.5rem;
+            border-top: 1px solid var(--border);
+            background: radial-gradient(circle at 50% 0%, rgba(139, 92, 246, 0.08), transparent 55%);
+        }
+
+        .goal-picker {
+            display: grid;
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+            gap: 0.9rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .goal-btn {
+            text-align: left;
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            border-radius: 15px;
+            padding: 1.05rem 1.1rem;
+            cursor: pointer;
+            color: var(--text-primary);
+            font-family: inherit;
+            display: flex;
+            flex-direction: column;
+            gap: 0.35rem;
+            transition: all 0.2s;
+        }
+
+        .goal-btn:hover {
+            border-color: var(--border-strong);
+            transform: translateY(-2px);
+        }
+
+        .goal-btn.active {
+            background: linear-gradient(155deg, rgba(139, 92, 246, 0.19), rgba(6, 182, 212, 0.12));
+            border-color: var(--primary);
+            box-shadow: 0 8px 28px rgba(139, 92, 246, 0.2);
+        }
+
+        .goal-btn-top {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 0.45rem;
+            min-width: 0;
+        }
+
+        .goal-btn .ver-pill {
+            white-space: normal;
+            text-align: right;
+            line-height: 1.2;
+            max-width: calc(100% - 2.1rem);
+            padding: 0.18rem 0.5rem;
+        }
+
+        .goal-btn .goal-icon { font-size: 1.5rem; line-height: 1; flex-shrink: 0; }
+        .goal-btn .goal-title { font-size: 1rem; font-weight: 700; letter-spacing: -0.015em; }
+        .goal-btn .goal-meta { font-size: 0.78rem; color: var(--secondary-light); font-weight: 600; }
+
+        .playbook-shell {
+            background: var(--bg-card);
+            border: 1px solid var(--border-strong);
+            border-radius: 20px;
+            padding: 1.85rem;
+            backdrop-filter: blur(12px);
+            margin-bottom: 2.25rem;
+            min-width: 0;
+            max-width: 100%;
+            overflow: hidden;
+        }
+
+        .playbook-grid > *,
+        .guide-subcard,
+        .step-row,
+        .trap-box,
+        .w101-card {
+            min-width: 0;
+            overflow-wrap: break-word;
+        }
+
+        .playbook-top {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            gap: 1rem;
+            flex-wrap: wrap;
+            padding-bottom: 1.25rem;
+            margin-bottom: 1.4rem;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+        }
+
+        .playbook-grid {
+            display: grid;
+            grid-template-columns: 0.92fr 1.08fr;
+            gap: 1.5rem;
+            align-items: start;
+        }
+
+        .guide-subcard {
+            background: rgba(10, 11, 18, 0.78);
+            border: 1px solid rgba(255, 255, 255, 0.07);
+            border-radius: 14px;
+            padding: 1.15rem 1.2rem;
+            margin-bottom: 1rem;
+        }
+
+        .guide-subcard:last-child { margin-bottom: 0; }
+        .guide-kicker {
+            font-size: 0.72rem;
+            font-weight: 800;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            color: var(--secondary-light);
+            margin-bottom: 0.45rem;
+            display: block;
+        }
+
+        .step-list {
+            display: flex;
+            flex-direction: column;
+            gap: 0.7rem;
+            list-style: none;
+        }
+
+        .step-row {
+            display: flex;
+            gap: 0.85rem;
+            align-items: flex-start;
+            background: rgba(10, 11, 18, 0.76);
+            border: 1px solid rgba(255, 255, 255, 0.07);
+            border-radius: 13px;
+            padding: 0.9rem 1rem;
+        }
+
+        .step-num {
+            width: 28px;
+            height: 28px;
+            border-radius: 8px;
+            flex-shrink: 0;
+            display: grid;
+            place-items: center;
+            font-family: var(--font-code);
+            font-size: 0.82rem;
+            font-weight: 800;
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            color: #07070a;
+        }
+
+        .step-row h4 { font-size: 0.96rem; font-weight: 700; margin-bottom: 0.2rem; }
+        .step-row p { font-size: 0.86rem; color: var(--text-secondary); margin: 0; line-height: 1.5; }
+        .step-row .tip { font-size: 0.8rem; color: var(--secondary-light); margin-top: 0.3rem; }
+
+        .traps-grid {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 0.85rem;
+            margin-top: 1.25rem;
+        }
+
+        .trap-box {
+            background: rgba(245, 158, 11, 0.06);
+            border: 1px solid rgba(245, 158, 11, 0.25);
+            border-radius: 13px;
+            padding: 0.95rem 1rem;
+            font-size: 0.84rem;
+        }
+
+        .trap-box strong { color: var(--accent-light); display: block; margin-bottom: 0.3rem; }
+        .trap-box .why { color: var(--text-secondary); margin-bottom: 0.4rem; }
+        .trap-box .fix { color: var(--emerald-light); font-weight: 500; }
+
+        .weights-101-grid {
+            display: grid;
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+            gap: 1rem;
+        }
+
+        .w101-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            border-radius: 15px;
+            padding: 1.15rem 1.2rem;
+        }
+
+        .w101-card strong {
+            display: block;
+            color: var(--primary-light);
+            font-size: 0.96rem;
+            margin-bottom: 0.35rem;
+        }
+
+        .w101-card p {
+            font-size: 0.86rem;
+            color: var(--text-secondary);
+            line-height: 1.52;
+        }
+
         /* Quick Install Section */
         .install-section {
             padding: 6.5rem 0;
@@ -808,10 +1039,12 @@
         @media (max-width: 1024px) {
             .grid-ecosystem { grid-template-columns: repeat(2, minmax(0, 1fr)); }
             .metrics-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+            .goal-picker, .weights-101-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
         }
 
         @media (max-width: 900px) {
             .hero-layout { grid-template-columns: 1fr; gap: 2.5rem; }
+            .playbook-grid, .traps-grid { grid-template-columns: 1fr; }
             .feature-row { grid-template-columns: 1fr; gap: 2rem; margin-bottom: 4rem; }
             .feature-row.reverse .feature-content,
             .feature-row.reverse .feature-visual { order: initial; }
@@ -835,6 +1068,7 @@
             .nav-links.open { display: flex; }
             .nav-links a { padding: 0.55rem 0.25rem; }
             .nav-links .btn-nav { text-align: center; margin-top: 0.35rem; }
+            .grid-studios { grid-template-columns: 1fr; margin-bottom: 3rem; }
             .grid-ecosystem { grid-template-columns: 1fr; }
             .install-box { padding: 1.4rem; }
             .container { padding: 0 1.15rem; }
@@ -844,7 +1078,9 @@
         }
 
         @media (max-width: 480px) {
-            .metrics-strip { grid-template-columns: 1fr; }
+            .metrics-strip, .goal-picker, .weights-101-grid { grid-template-columns: 1fr; }
+            .playbook-shell { padding: 1.25rem; }
+            code { white-space: normal; word-break: break-word; }
             .logo span { display: none; }
             .hero-tag { font-size: 0.76rem; padding: 0.36rem 0.8rem; }
             .terminal-body { font-size: 0.72rem; padding: 0.95rem; }
@@ -863,14 +1099,15 @@
             <nav>
                 <a href="#" class="logo">
                     <img src="favicon.svg" alt="" class="logo-mark" width="30" height="30">
-                    Ash Forge <span>/ Sovereign AI Ecosystem</span>
+                    Ash Forge <span>/ AI Creation Studios</span>
                 </a>
                 <div class="nav-links" id="nav-links">
-                    <a href="#ecosystem">Ecosystem</a>
+                    <a href="#first-model">First Model Guide</a>
+                    <a href="#studios">Forge Studios</a>
+                    <a href="#ecosystem">Haven Runtime</a>
                     <a href="#architecture">Architecture</a>
                     <a href="#install">Quick Install</a>
                     <a href="https://haven.barrersoftware.com" target="_blank">Haven Portal ↗</a>
-                    <a href="https://barrersoftware.com/products.html" target="_blank">Barrer Products ↗</a>
                     <a href="https://github.com/ash-forge" class="btn-nav" target="_blank">GitHub ↗</a>
                 </div>
                 <button class="menu-toggle" id="menu-toggle" aria-label="Toggle Menu">☰</button>
@@ -882,26 +1119,29 @@
         <div class="container">
             <div class="hero-layout">
                 <div class="hero-left">
-                    <a href="https://github.com/ssfdre38/haven-server-cs/releases/tag/v2.1.3" target="_blank" class="hero-tag" data-gh-link="ssfdre38/haven-server-cs" data-gh-asset="release">
+                    <a href="https://github.com/ash-forge/ash-forge/releases/latest" target="_blank" data-gh-link="ash-forge/ash-forge" data-gh-asset="release" class="hero-tag">
                         <span class="pulse-dot"></span>
-                        <span data-gh-version="ssfdre38/haven-server-cs" data-gh-template="Haven AI Suite {ver} Released — Full Sovereign Stack ↗">Haven AI Suite v2.1.3 Released — Full Sovereign Stack ↗</span>
+                        <span data-gh-version="ash-forge/ash-forge" data-gh-template="NEW: Ash Forge {ver} — First-Time Model Builder Hub &amp; Studio Orchestrator ↗">NEW: Ash Forge v1.1.0 — First-Time Model Builder Hub &amp; Studio Orchestrator ↗</span>
                     </a>
                     <h1>Forge Your AI.<br><span class="gradient-text">Your Way.</span></h1>
                     <p class="hero-desc">
-                        A sovereign, zero-Python, security-hardened local AI ecosystem under the Barrer Software umbrella.
-                        Train clean-room models from scratch, run bare-metal C++20 LLM &amp; Diffusion engines, link multi-node GPU grids over Mesh VPNs, and own 100% of your weights and memory.
+                        Built for <strong>first-time model builders</strong> and sovereign creators. Follow 5 guided steps inside <strong>Ash Forge</strong> — with PC hardware checks, data recipes, and zero Python setup — to build your own portable <code>.safetensors</code> &amp; GGUF v3 weights from the ground up.
                     </p>
                     <div class="cta-group">
-                        <a href="https://github.com/ssfdre38/haven-server-cs/releases/download/v2.1.3/HavenSuite-Setup-v2.1.3-win-x64.exe" data-gh-link="ssfdre38/haven-server-cs" data-gh-asset="setup-exe" data-gh-template="⬇ Download Haven Suite {ver}{size}" class="btn btn-glow">⬇ Download Haven Suite v2.1.3 · 61.2&nbsp;MB</a>
-                        <a href="#ecosystem" class="btn btn-outline">Explore Ecosystem</a>
-                        <a href="https://haven.barrersoftware.com" target="_blank" class="btn btn-outline">Haven Portal ↗</a>
+                        <a href="https://github.com/ash-forge/ash-forge/releases/latest" data-gh-link="ash-forge/ash-forge" data-gh-asset="setup-exe" data-gh-template="⬇ Download Ash Forge {ver}{size}" class="btn btn-glow">⬇ Download Ash Forge v1.1.0</a>
+                        <a href="#first-model" class="btn btn-outline">✨ Build Your First Model</a>
+                        <a href="#studios" class="btn btn-outline">🔥 Explore Studios</a>
                     </div>
                     <div class="hero-sublinks">
-                        <a href="https://github.com/ssfdre38/haven-server-cs/releases/download/v2.1.3/HavenSuite-v2.1.3-win-x64-portable.zip" data-gh-link="ssfdre38/haven-server-cs" data-gh-asset="portable-zip" data-gh-template="Portable ZIP ({ver}{size})">Portable ZIP (v2.1.3 · 63.5 MB)</a>
+                        <a href="https://github.com/ash-forge/ash-forge/blob/main/guides.json" target="_blank">Verify guides.json (GitHub) ↗</a>
                         <span>·</span>
-                        <a href="https://github.com/ssfdre38/haven-ai-studio-android/releases/download/v1.2.0/HavenAIStudio-v1.2.0.apk" data-gh-link="ssfdre38/haven-ai-studio-android" data-gh-asset="apk" data-gh-template="Android APK {ver}{size}">Android APK v1.2.0 · 14.2 MB</a>
+                        <a href="https://github.com/ash-forge/ash-forge/blob/main/catalog.json" target="_blank">Verify catalog.json (GitHub) ↗</a>
                         <span>·</span>
-                        <a href="https://github.com/ssfdre38/haven-server-cs/releases/download/v2.1.3/SHA256SUMS.txt" target="_blank" data-gh-link="ssfdre38/haven-server-cs" data-gh-asset="sha256">SHA256SUMS</a>
+                        <a href="https://github.com/ash-forge/vocal-forge/releases/latest" target="_blank" data-gh-link="ash-forge/vocal-forge" data-gh-asset="release" data-gh-template="Vocal Forge {ver}">Vocal Forge v0.3.0</a>
+                        <span>·</span>
+                        <a href="https://github.com/ash-forge/diffusion-forge/releases/latest" target="_blank" data-gh-link="ash-forge/diffusion-forge" data-gh-asset="release" data-gh-template="Diffusion Forge {ver}">Diffusion Forge v0.5.0</a>
+                        <span>·</span>
+                        <a href="https://github.com/ash-forge/lora-forge/releases/latest" target="_blank" data-gh-link="ash-forge/lora-forge" data-gh-asset="release" data-gh-template="LoRA Forge {ver}">LoRA Forge v0.4.4</a>
                     </div>
                 </div>
 
@@ -912,21 +1152,20 @@
                                 <div class="dot dot-red"></div>
                                 <div class="dot dot-yellow"></div>
                                 <div class="dot dot-green"></div>
-                                <div class="terminal-title">haven-suite --full-stack · v2.1.3</div>
+                                <div class="terminal-title">ash-forge · Sovereign Creation Suite → Haven Runtime</div>
                             </div>
                         </div>
                         <div class="terminal-body">
                             <div class="terminal-line">
-                                <span class="terminal-prompt">haven$</span>
-                                <span class="terminal-cmd">Start_Haven_Suite.bat</span>
+                                <span class="terminal-prompt">forge$</span>
+                                <span class="terminal-cmd">vocal-forge package model.vfckpt voice_bundle.st --gguf</span>
                             </div>
-                            <div class="terminal-output">[haven-cpp]        <span class="t-green">ONLINE</span>    http://127.0.0.1:11436 · AVX2/CUDA · 64-bit .hmb
-[haven-diffusion]  <span class="t-green">ONLINE</span>    http://127.0.0.1:1235  · SD1.5/SDXL/FLUX + LoRA
-[haven-server-cs]  <span class="t-cyan">LISTENING</span> :18799 (Web UI · OpenAI /v1/* · Voice · RAG)
-[mesh-vpn]         <span class="t-amber">LOCKED</span>    NetBird wt0 (100.95.198.162) + 127.0.0.1 · 6 peers
-[agy-subsystem]    <span class="t-violet">ACTIVE</span>    8 grouped models (20 variants) · standby sleep
-[whatsapp]         <span class="t-green">READY</span>     Meta Cloud API + in-Admin Baileys QR Bridge
-[grid-master]      <span class="t-cyan">CLUSTER</span>   Worker-Office joined (RTX 4090 24GB · 0-drop)</div>
+                            <div class="terminal-output">[vocal-forge]      <span class="t-green">BUNDLED</span>   HavenVoiceBundle .safetensors (BF16 + G2P)
+[vocal-forge]      <span class="t-cyan">EXPORTED</span>  voice_q8_0.gguf (GGUF v3 · Q8_0 · aligned)
+[diffusion-forge]  <span class="t-violet">READY</span>     16-ch FLUX DiT + HavenBundle .safetensors
+[lora-forge]       <span class="t-amber">READY</span>     SDXL / FLUX / Wan / LTX-2 Kohya weights
+[model-studio]     <span class="t-green">MAPPED</span>    400 GB zero-copy GGUF / SafeTensors (&lt;309ms)
+[haven-runtime]    <span class="t-cyan">DEPLOY</span>    haven-server-cs · haven-cpp · haven-diffusion</div>
                         </div>
                     </div>
                 </div>
@@ -934,39 +1173,188 @@
 
             <div class="metrics-strip">
                 <div class="metric-box">
+                    <div class="metric-val">4 Forge Studios</div>
+                    <div class="metric-lbl">Vocal · Diffusion · LoRA · ModelStudio IDE</div>
+                </div>
+                <div class="metric-box">
                     <div class="metric-val">Zero Python</div>
-                    <div class="metric-lbl">Pure ISO C++20 &amp; Zero-NuGet .NET 10</div>
+                    <div class="metric-lbl">Zero-NuGet .NET 10 &amp; Pure ISO C++20</div>
                 </div>
                 <div class="metric-box">
-                    <div class="metric-val">3-in-1 Suite</div>
-                    <div class="metric-lbl">haven-server-cs + haven-cpp + haven-diffusion</div>
+                    <div class="metric-val">GGUF v3 &amp; Bundle</div>
+                    <div class="metric-lbl">Portable Q8_0 / BF16 / F16 SafeTensors export</div>
                 </div>
                 <div class="metric-box">
-                    <div class="metric-val">64-Bit HMB</div>
-                    <div class="metric-lbl">Sub-ms zero-copy cross-channel memory</div>
-                </div>
-                <div class="metric-box">
-                    <div class="metric-val">4 Mesh VPNs</div>
-                    <div class="metric-lbl">NetBird · Tailscale · ZeroTier · WireGuard</div>
+                    <div class="metric-val">64-Bit HMB &amp; Grid</div>
+                    <div class="metric-lbl">Zero-copy memory · 4 Mesh VPNs · Haven Suite</div>
                 </div>
             </div>
         </div>
     </section>
 
-    <section id="ecosystem" class="ecosystem">
+    <section id="first-model" class="builder-section" style="scroll-margin-top: 4.5rem;">
         <div class="container">
-            <div class="section-header">
-                <span class="section-eyebrow">Sovereign Stack Catalog</span>
-                <h2>The Ash Forge &amp; Haven AI Ecosystem</h2>
-                <p>Nine interconnected native engines, studios, open models, and mobile gateways engineered for bare-metal speed and 100% user ownership.</p>
+            <div class="section-header" style="margin-bottom: 2.5rem;">
+                <span class="section-eyebrow">Start Here · Zero Experience Required</span>
+                <h2>Build Your First Model &amp; Weights</h2>
+                <p>You do not need to guess hyperparameters or wrestle with broken Python scripts. Pick what you want to create below to see the exact data recipe, 5 step-by-step milestones, and the beginner traps Ash Forge automatically guards against.</p>
             </div>
 
-            <div class="filter-bar" role="tablist" aria-label="Filter ecosystem projects">
-                <button class="filter-btn active" data-filter="all">All Projects (9)</button>
-                <button class="filter-btn" data-filter="suite">Core Haven Suite</button>
-                <button class="filter-btn" data-filter="studios">Training &amp; Model Studios</button>
-                <button class="filter-btn" data-filter="models">Open Models &amp; Memory</button>
-                <button class="filter-btn" data-filter="mobile">Mobile &amp; Agents</button>
+            <div class="goal-picker" id="af-goal-picker" role="tablist" aria-label="Choose what model to build first"></div>
+
+            <div class="playbook-shell" id="af-playbook-shell">
+                <div class="playbook-top" id="af-playbook-top"></div>
+                <div class="playbook-grid">
+                    <div id="af-playbook-left"></div>
+                    <div id="af-playbook-right"></div>
+                </div>
+                <div class="traps-grid" id="af-playbook-traps"></div>
+                <div style="margin-top:1.35rem;padding-top:1.15rem;border-top:1px solid rgba(255,255,255,0.08);display:flex;justify-content:space-between;align-items:center;gap:0.85rem;flex-wrap:wrap;">
+                    <div style="font-size:0.88rem;color:var(--secondary-light);" id="af-playbook-where"></div>
+                    <div style="display:flex;gap:0.65rem;flex-wrap:wrap;">
+                        <a href="https://github.com/ash-forge/ash-forge/releases/latest" data-gh-link="ash-forge/ash-forge" data-gh-asset="setup-exe" data-gh-template="⬇ Open Guided Hub ({ver})" class="btn btn-glow" style="padding:0.62rem 1.15rem;font-size:0.88rem;">⬇ Open Guided Hub (v1.1.0)</a>
+                        <a href="https://github.com/ash-forge/ash-forge/blob/main/guides.json" target="_blank" class="btn btn-outline" style="padding:0.62rem 1.1rem;font-size:0.88rem;">🔍 Inspect guides.json ↗</a>
+                    </div>
+                </div>
+            </div>
+
+            <div style="margin-bottom:1rem;">
+                <span class="section-eyebrow" style="margin-bottom:0.2rem;">Models &amp; Weights 101 · Plain English</span>
+                <h3 style="font-size:1.35rem;font-weight:800;letter-spacing:-0.02em;">What Actually Happens When You Train a Model?</h3>
+            </div>
+            <div class="weights-101-grid">
+                <div class="w101-card">
+                    <strong>1. Weights Are Just Learned Numbers</strong>
+                    <p>A model file (<code>.safetensors</code> or <code>.gguf</code>) is simply a structured file of learned numbers. Training gently nudges those numbers until outputs match your examples. Whoever holds the file owns the model.</p>
+                </div>
+                <div class="w101-card">
+                    <strong>2. Clean Data Beats Huge Data</strong>
+                    <p>5–20 minutes of quiet speech or 20 crisp, varied images beat thousands of messy files. Every Ash Forge studio cleans, deduplicates, and validates your dataset <em>before</em> step 1 of training starts.</p>
+                </div>
+                <div class="w101-card">
+                    <strong>3. Loss &amp; Checkpoints Keep You Safe</strong>
+                    <p><strong>Loss</strong> is your model's mistake score — watch it drop smoothly. <strong>Checkpoints</strong> are saved snapshots along the way, so if you train too long you can always pick an earlier, cleaner version.</p>
+                </div>
+                <div class="w101-card">
+                    <strong>4. Quantize Once, Run Anywhere</strong>
+                    <p>Export raw training weights as <code>.safetensors</code>, or pack compact <code>Q8_0</code> / <code>Q4_K_M</code> <code>.gguf</code> weights so your custom creation runs offline at full speed on your laptop, desktop GPU, or Haven node.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="studios" class="ecosystem">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-eyebrow">Ash Forge Foundry · Model Creation Suite</span>
+                <h2>The Ash Forge Creation Studios</h2>
+                <p>Four native, zero-bloat creation studios built to train, curate, inspect, and export sovereign voice, image, LoRA, and LLM models into portable <code>.safetensors</code> and GGUF v3 weights — separate from runtime inference engines.</p>
+            </div>
+
+            <div class="grid-studios">
+                <!-- Studio 1: Vocal Forge (NEW) -->
+                <article class="card">
+                    <div>
+                        <div class="card-top">
+                            <span class="card-icon">🎙️</span>
+                            <span class="ver-pill cyan" data-gh-version="ash-forge/vocal-forge" data-gh-template="{ver} · Voice Studio">v0.3.0 · Voice Studio</span>
+                        </div>
+                        <h3>Vocal Forge</h3>
+                        <p>Zero-NuGet <code>.NET 10</code> From-Scratch Voice Model Creation Studio (WPF Desktop + Headless Web UI + CLI). Record or import multi-format audio (<code>.wav</code>/<code>.m4a</code>/<code>.mp3</code>/<code>.flac</code>), profile musical vocal range, curate 24 kHz shards, train Acoustic DiT + <code>HavenNeuralVocoder</code> on CPU SIMD or CUDA/Cloud TPU, and package portable <code>HavenVoiceBundle</code> <code>.safetensors</code> &amp; native GGUF v3 (<code>Q8_0</code>/<code>BF16</code>/<code>F16</code>/<code>F32</code>).</p>
+                        <div class="card-tags">
+                            <span class="tag tag-active">From-Scratch Voice</span>
+                            <span class="tag">GGUF v3 Q8_0</span>
+                            <span class="tag">WPF + Web UI</span>
+                            <span class="tag">AGPLv3</span>
+                        </div>
+                    </div>
+                    <div class="card-links">
+                        <a href="https://github.com/ash-forge/vocal-forge/releases/latest" target="_blank" data-gh-link="ash-forge/vocal-forge" data-gh-asset="setup-exe" data-gh-template="⬇ Download {ver}{size}" class="primary-link">⬇ Download v0.3.0</a>
+                        <a href="https://github.com/ash-forge/vocal-forge" target="_blank">GitHub ↗</a>
+                        <a href="https://github.com/ash-forge/vocal-forge#the-5-step-voice-model-creation-workflow" target="_blank">5-Step Workflow ↗</a>
+                    </div>
+                </article>
+
+                <!-- Studio 2: Diffusion Forge -->
+                <article class="card">
+                    <div>
+                        <div class="card-top">
+                            <span class="card-icon">🔥</span>
+                            <span class="ver-pill cyan" data-gh-version="ash-forge/diffusion-forge" data-gh-template="{ver} · Zero-Python">v0.5.0 · Zero-Python</span>
+                        </div>
+                        <h3>Diffusion Forge</h3>
+                        <p>Native, zero-NuGet <code>.NET 10</code> clean-room image model creation studio. Train 4-ch or 16-ch FLUX-grade KL-VAEs, Text Transformers, and Rectified Flow DiTs strictly from your own datasets with CUDA/cuBLAS, Vulkan SPIR-V, AVX2, <code>.dflat</code> FP16 caching, WD14 ONNX captioning, and portable <code>HavenBundle</code> + GGUF v3 export.</p>
+                        <div class="card-tags">
+                            <span class="tag tag-active">From-Scratch DiT</span>
+                            <span class="tag">CUDA / Vulkan</span>
+                            <span class="tag">GGUF v3</span>
+                            <span class="tag">AGPLv3</span>
+                        </div>
+                    </div>
+                    <div class="card-links">
+                        <a href="https://github.com/ash-forge/diffusion-forge/releases/latest" target="_blank" data-gh-link="ash-forge/diffusion-forge" data-gh-asset="setup-exe" data-gh-template="⬇ Download {ver}{size}" class="primary-link">⬇ Download v0.5.0</a>
+                        <a href="https://github.com/ash-forge/diffusion-forge" target="_blank">GitHub ↗</a>
+                        <a href="https://grey-liquid.com/diffusion-forge.html" target="_blank">Architecture ↗</a>
+                    </div>
+                </article>
+
+                <!-- Studio 3: LoRA Forge -->
+                <article class="card">
+                    <div>
+                        <div class="card-top">
+                            <span class="card-icon">🧪</span>
+                            <span class="ver-pill" data-gh-version="ash-forge/lora-forge" data-gh-template="{ver} · Image+Video">v0.4.4 · Image+Video</span>
+                        </div>
+                        <h3>LoRA Forge</h3>
+                        <p>Zero-bloat <code>.NET 10</code> dataset preparation, perceptual deduplication, WD14 ONNX &amp; Vision LLM captioning, and universal image &amp; video LoRA training (SD 1.5, SDXL, Pony, FLUX.1, Wan 2.1/2.2, LTX-2) across CPU, CUDA, and Cloud TPU — with desktop WPF + headless Web UI.</p>
+                        <div class="card-tags">
+                            <span class="tag tag-active">Kohya .safetensors</span>
+                            <span class="tag">WPF + Web UI</span>
+                            <span class="tag">CUDA / TPU</span>
+                            <span class="tag">AGPLv3</span>
+                        </div>
+                    </div>
+                    <div class="card-links">
+                        <a href="https://github.com/ash-forge/lora-forge/releases/latest" target="_blank" data-gh-link="ash-forge/lora-forge" data-gh-asset="setup-exe" data-gh-template="⬇ Download {ver} ↗" class="primary-link">⬇ Download v0.4.4 ↗</a>
+                        <a href="https://github.com/ash-forge/lora-forge" target="_blank">GitHub ↗</a>
+                        <a href="https://grey-liquid.com/lora-forge.html" target="_blank">Docs ↗</a>
+                    </div>
+                </article>
+
+                <!-- Studio 4: ModelStudio IDE -->
+                <article class="card">
+                    <div>
+                        <div class="card-top">
+                            <span class="card-icon">🔬</span>
+                            <span class="ver-pill" data-gh-version="ash-forge/model-studio-ide" data-gh-template="{ver} · Ash Forge">v2.0.0 · Ash Forge</span>
+                        </div>
+                        <h3>ModelStudio IDE</h3>
+                        <p>Flagship Ash Forge visual LLM studio &amp; from-scratch creator. Opens 400+ GB GGUF, SafeTensors, and ONNX checkpoints in <code>&lt;309ms</code> via zero-copy <code>MemoryMappedFile</code> with precision quantization, SLERP model merging, Jinja2 template editing, and direct Ollama/HF publishing.</p>
+                        <div class="card-tags">
+                            <span class="tag tag-active">400GB Zero-Copy</span>
+                            <span class="tag">SLERP &amp; Quant</span>
+                            <span class="tag">GGUF / ONNX</span>
+                            <span class="tag">MIT</span>
+                        </div>
+                    </div>
+                    <div class="card-links">
+                        <a href="https://github.com/ash-forge/model-studio-ide/releases/latest" target="_blank" data-gh-link="ash-forge/model-studio-ide" data-gh-asset="release" data-gh-template="⬇ Release {ver} ↗" class="primary-link">⬇ Release v2.0.0 ↗</a>
+                        <a href="https://github.com/ash-forge/model-studio-ide" target="_blank">GitHub ↗</a>
+                    </div>
+                </article>
+            </div>
+
+            <div id="ecosystem" class="sub-header" style="scroll-margin-top: 6rem;">
+                <div>
+                    <span class="section-eyebrow" style="margin-bottom: 0.25rem;">Connected Runtime &amp; Open Models</span>
+                    <h3>Haven AI Runtime Stack &amp; Open Weights</h3>
+                    <p>Deploy the models crafted in Ash Forge directly into bare-metal Haven runtimes, mobile gateways, and 64-bit HMB memory vaults.</p>
+                </div>
+                <div class="filter-bar" style="margin-bottom: 0;" role="tablist" aria-label="Filter runtime and model projects">
+                    <button class="filter-btn active" data-filter="all">All (6)</button>
+                    <button class="filter-btn" data-filter="suite">Haven Runtimes (4)</button>
+                    <button class="filter-btn" data-filter="models">Open Models &amp; Memory (2)</button>
+                </div>
             </div>
 
             <div class="grid-ecosystem">
@@ -986,7 +1374,7 @@
                         </div>
                     </div>
                     <div class="card-links">
-                        <a href="https://github.com/ssfdre38/haven-server-cs/releases/download/v2.1.3/HavenSuite-Setup-v2.1.3-win-x64.exe" data-gh-link="ssfdre38/haven-server-cs" data-gh-asset="setup-exe" data-gh-template="⬇ Setup {ver}" class="primary-link">⬇ Setup v2.1.3</a>
+                        <a href="https://github.com/ssfdre38/haven-server-cs/releases/latest" data-gh-link="ssfdre38/haven-server-cs" data-gh-asset="setup-exe" data-gh-template="⬇ Setup {ver}" class="primary-link">⬇ Setup v2.1.3</a>
                         <a href="https://github.com/ssfdre38/haven-server-cs" target="_blank">GitHub ↗</a>
                         <a href="https://haven.barrersoftware.com" target="_blank">Haven Portal ↗</a>
                     </div>
@@ -1014,14 +1402,14 @@
                 </article>
 
                 <!-- 3. Haven Diffusion -->
-                <article class="card" data-cat="suite studios">
+                <article class="card" data-cat="suite">
                     <div>
                         <div class="card-top">
                             <span class="card-icon">🎨</span>
                             <span class="ver-pill cyan" data-gh-version="ssfdre38/haven-diffusion" data-gh-template="{ver} · Zero-Dep">v0.7.0 · Zero-Dep</span>
                         </div>
                         <h3>Haven Diffusion</h3>
-                        <p>100% clean-room, zero-dependency ISO C++20 diffusion engine &amp; embedded HTTP/SSE studio (no <code>ggml</code>, no <code>libpng</code>, no Python). Runs SD 1.5, SDXL, FLUX.1, and <code>HavenBundle</code> weights with live Multi-LoRA stacking, img2img, inpainting, and ESRGAN upscaling.</p>
+                        <p>100% clean-room, zero-dependency ISO C++20 diffusion engine &amp; embedded HTTP/SSE studio (no <code>ggml</code>, no <code>libpng</code>, no Python). Runs SD 1.5, SDXL, FLUX.1, and <code>HavenBundle</code> weights from Diffusion Forge with live Multi-LoRA stacking, img2img, inpainting, and ESRGAN upscaling.</p>
                         <div class="card-tags">
                             <span class="tag tag-active">Clean-Room C++20</span>
                             <span class="tag">Multi-LoRA</span>
@@ -1056,71 +1444,7 @@
                     </div>
                 </article>
 
-                <!-- 5. ModelStudio IDE -->
-                <article class="card" data-cat="studios models">
-                    <div>
-                        <div class="card-top">
-                            <span class="card-icon">🔬</span>
-                            <span class="ver-pill" data-gh-version="ash-forge/model-studio-ide" data-gh-template="{ver} · Ash Forge">v2.0.0 · Ash Forge</span>
-                        </div>
-                        <h3>ModelStudio IDE</h3>
-                        <p>Flagship Ash Forge visual LLM studio &amp; from-scratch creator. Opens 400+ GB GGUF, SafeTensors, and ONNX checkpoints in <code>&lt;309ms</code> via zero-copy <code>MemoryMappedFile</code> with precision quantization, SLERP model merging, Jinja2 template editing, and direct Ollama/HF publishing.</p>
-                        <div class="card-tags">
-                            <span class="tag tag-active">400GB Zero-Copy</span>
-                            <span class="tag">SLERP &amp; Quant</span>
-                            <span class="tag">MIT</span>
-                        </div>
-                    </div>
-                    <div class="card-links">
-                        <a href="https://github.com/ash-forge/model-studio-ide/releases/latest" target="_blank" data-gh-link="ash-forge/model-studio-ide" data-gh-asset="release" data-gh-template="⬇ Release {ver} ↗" class="primary-link">⬇ Release v2.0.0 ↗</a>
-                        <a href="https://github.com/ash-forge/model-studio-ide" target="_blank">GitHub ↗</a>
-                    </div>
-                </article>
-
-                <!-- 6. Diffusion Forge -->
-                <article class="card" data-cat="studios">
-                    <div>
-                        <div class="card-top">
-                            <span class="card-icon">🔥</span>
-                            <span class="ver-pill cyan">Zero-Python · .NET 10</span>
-                        </div>
-                        <h3>Diffusion Forge</h3>
-                        <p>Native, zero-NuGet <code>.NET 10</code> clean-room image model creation studio. Train 4-ch or 16-ch FLUX-grade KL-VAEs, Text Transformers, and Rectified Flow DiTs strictly from your own datasets with CUDA/cuBLAS, Vulkan SPIR-V, AVX2, <code>.dflat</code> FP16 caching, WD14 ONNX captioning, and <code>HavenBundle</code> export.</p>
-                        <div class="card-tags">
-                            <span class="tag tag-active">From-Scratch DiT</span>
-                            <span class="tag">CUDA / Vulkan</span>
-                            <span class="tag">AGPLv3</span>
-                        </div>
-                    </div>
-                    <div class="card-links">
-                        <a href="https://github.com/ssfdre38/diffusion-forge" target="_blank" class="primary-link">GitHub Repo ↗</a>
-                        <a href="https://grey-liquid.com/diffusion-forge.html" target="_blank">Architecture ↗</a>
-                    </div>
-                </article>
-
-                <!-- 7. LoRA Forge -->
-                <article class="card" data-cat="studios">
-                    <div>
-                        <div class="card-top">
-                            <span class="card-icon">🧪</span>
-                            <span class="ver-pill" data-gh-version="ssfdre38/lora-forge" data-gh-template="{ver} · Image+Video">v0.4.4 · Image+Video</span>
-                        </div>
-                        <h3>LoRA Forge</h3>
-                        <p>Zero-bloat <code>.NET 10</code> dataset preparation, perceptual deduplication, WD14 ONNX &amp; Vision LLM captioning, and universal image &amp; video LoRA training (SD 1.5, SDXL, Pony, FLUX.1, Wan 2.1/2.2, LTX-2) across CPU, CUDA, and Cloud TPU — with desktop WPF + headless Web UI.</p>
-                        <div class="card-tags">
-                            <span class="tag tag-active">Kohya .safetensors</span>
-                            <span class="tag">WPF + Web UI</span>
-                            <span class="tag">AGPLv3</span>
-                        </div>
-                    </div>
-                    <div class="card-links">
-                        <a href="https://github.com/ssfdre38/lora-forge/releases/latest" target="_blank" data-gh-link="ssfdre38/lora-forge" data-gh-asset="setup-exe" data-gh-template="⬇ Download {ver} ↗" class="primary-link">⬇ Download v0.4.4 ↗</a>
-                        <a href="https://github.com/ssfdre38/lora-forge" target="_blank">GitHub ↗</a>
-                        <a href="https://grey-liquid.com/lora-forge.html" target="_blank">Docs ↗</a>
-                    </div>
-                </article>
-
-                <!-- 8. Ava 26B & G4 Turbo -->
+                <!-- 5. Ava 26B & G4 Turbo -->
                 <article class="card" data-cat="models">
                     <div>
                         <div class="card-top">
@@ -1142,7 +1466,7 @@
                     </div>
                 </article>
 
-                <!-- 9. 64-Bit HMB Memory Bus -->
+                <!-- 6. 64-Bit HMB Memory Bus -->
                 <article class="card" data-cat="models mobile">
                     <div>
                         <div class="card-top">
@@ -1169,9 +1493,45 @@
     <section id="architecture" class="features">
         <div class="container">
             <div class="section-header" style="margin-bottom: 4rem;">
-                <span class="section-eyebrow">Under the Hood · v2.1.3</span>
-                <h2>Built for Real Local &amp; Multi-Node Loads</h2>
-                <p>No fragile wrappers or cloud lock-in — every subsystem is engineered for verifiable security, zero-drop streaming, and instant hardware control.</p>
+                <span class="section-eyebrow">Under the Hood · Forge Studios &amp; Haven v2.1.3</span>
+                <h2>Create From Scratch. Deploy Anywhere.</h2>
+                <p>Clean separation by design: Ash Forge studios create portable model weights, while bare-metal Haven runtimes serve them across single workstations or multi-node GPU grids.</p>
+            </div>
+
+            <!-- Row 0: Ash Forge 5-Step Model Creation Pipeline (Vocal Forge & Diffusion Forge) -->
+            <div class="feature-row reverse">
+                <div class="feature-content">
+                    <span class="feature-badge" style="background:rgba(139,92,246,0.14); color:var(--primary-light); border:1px solid rgba(139,92,246,0.34);">Ash Forge Foundry</span>
+                    <h3>5-Step Clean-Room Voice &amp; Image Model Creation</h3>
+                    <p>Vocal Forge and Diffusion Forge share one deterministic zero-NuGet <code>.NET 10</code> creation workflow — from raw recordings or images straight to portable <code>HavenBundle</code> <code>.safetensors</code> and quantized GGUF v3 weights.</p>
+                    <ul class="feature-list">
+                        <li><code>init</code> scaffolds project workspaces &amp; standalone CUDA / Cloud TPU training kernels</li>
+                        <li>Multi-format Dataset Foundry (<code>.wav</code>/<code>.m4a</code>/<code>.mp3</code>/<code>.flac</code> + VAD + Musical Vocal Range Profiler)</li>
+                        <li>Native SIMD CPU training + emitted PyTorch <code>HavenNeuralVocoder</code> &amp; DiT CUDA/TPU kernels</li>
+                        <li>Constant-RAM 2-pass packager exports <code>HavenVoiceBundle</code> <code>.safetensors</code> &amp; GGUF v3 (<code>Q8_0</code>/<code>BF16</code>/<code>F16</code>)</li>
+                    </ul>
+                </div>
+                <div class="feature-visual">
+                    <div class="terminal">
+                        <div class="terminal-header">
+                            <div class="terminal-dots">
+                                <div class="dot dot-red"></div><div class="dot dot-yellow"></div><div class="dot dot-green"></div>
+                                <div class="terminal-title">vocal-forge · 5-Step Voice Model Creation Pipeline</div>
+                            </div>
+                        </div>
+                        <div class="terminal-body">
+                            <div class="terminal-line">
+                                <span class="terminal-prompt">forge$</span>
+                                <span class="terminal-cmd">vocal-forge init ./my_voice --arch HavenVoice</span>
+                            </div>
+                            <div class="terminal-output">[1. init]    <span class="t-green">READY</span>     raw_audio/ · dataset_24k/ · out/train_vocal_kernel.py
+[2. curate]  <span class="t-cyan">CURATED</span>   24 kHz PCM16 · -20 dBFS · TAR shards + manifest.jsonl
+[3. train]   <span class="t-violet">TRAINED</span>   Acoustic Flow DiT + HavenNeuralVocoder (CPU / TPU)
+[4. audition]<span class="t-amber">VERIFIED</span>  Clean-Room ARPAbet G2P + Checkpoint Mel Preview
+[5. package] <span class="t-green">EXPORTED</span>  my_voice_bundle.safetensors + my_voice_q8_0.gguf</div>
+                        </div>
+                    </div>
+                </div>
             </div>
 
             <!-- Row 1: Compute Grid v2 -->
@@ -1198,7 +1558,7 @@
                         <div class="terminal-body">
                             <div class="terminal-line">
                                 <span class="terminal-prompt">node$</span>
-                                <span class="terminal-cmd">haven-server-cs --worker --master http://ns1003135.mesh.barrer.net:18799</span>
+                                <span class="terminal-cmd">haven-server-cs --worker --master http://haven-node.mesh.example:18799</span>
                             </div>
                             <div class="terminal-output">[grid-worker] Mesh route resolved via NetBird (wt0 · RTT 4.2ms)
 [grid-worker] <span class="t-green">AUTHORIZED</span> as 'Worker-Office' (hot-join active)
@@ -1234,8 +1594,8 @@
                         <div class="terminal-body">
                             <div class="terminal-output">{
   "primary_provider": <span class="t-cyan">"netbird"</span>,
-  "mesh_ip": <span class="t-green">"100.95.198.162"</span>,
-  "mesh_fqdn": <span class="t-violet">"ns1003135.mesh.barrer.net"</span>,
+  "mesh_ip": <span class="t-green">"100.64.0.10"</span>,
+  "mesh_fqdn": <span class="t-violet">"haven-node.mesh.example"</span>,
   "mesh_only_locked": <span class="t-green">true</span>,
   "public_exposure": <span class="t-green">"protected"</span>,
   "peers_online": 6
@@ -1327,12 +1687,37 @@
 
             <div class="install-box">
                 <div class="install-tabs" role="tablist">
-                    <button class="install-tab active" data-pane="pane-win">Windows All-In-One (.exe)</button>
-                    <button class="install-tab" data-pane="pane-deb">Debian / Ubuntu (.deb)</button>
-                    <button class="install-tab" data-pane="pane-unix">Linux / macOS Full Suite</button>
+                    <button class="install-tab active" data-pane="pane-forge">Ash Forge Orchestrator (1-Line)</button>
+                    <button class="install-tab" data-pane="pane-win">Haven Suite: Windows (.exe)</button>
+                    <button class="install-tab" data-pane="pane-deb">Haven Suite: Debian / Ubuntu</button>
+                    <button class="install-tab" data-pane="pane-unix">Haven Suite: Linux / macOS</button>
                 </div>
 
-                <div class="install-pane active" id="pane-win">
+                <div class="install-pane active" id="pane-forge">
+                    <div class="terminal">
+                        <div class="terminal-header">
+                            <div class="terminal-dots">
+                                <div class="dot dot-red"></div><div class="dot dot-yellow"></div><div class="dot dot-green"></div>
+                                <div class="terminal-title">Ash Forge v1.1.0 · First-Time Builder Hub &amp; Studio Orchestrator</div>
+                            </div>
+                            <button class="copy-btn" data-copy="code-forge">Copy</button>
+                        </div>
+                        <div class="terminal-body"><pre id="code-forge" class="terminal-output"># Windows 1-Line SHA-256 Verified Installer (Desktop WPF Hub + Guided Playbook + Web Hub :18900)
+irm https://raw.githubusercontent.com/ash-forge/ash-forge/main/scripts/install.ps1 | iex
+
+# Linux x64 1-Line SHA-256 Verified Installer (CLI + Headless Web Hub :18900)
+curl -fsSL https://raw.githubusercontent.com/ash-forge/ash-forge/main/scripts/install.sh | bash
+
+# Check your PC hardware readiness &amp; read any first-time builder playbook
+ash-forge doctor
+ash-forge guide vocal-forge
+
+# Install &amp; launch any Forge studio in Desktop, Web, or Both modes
+ash-forge install vocal-forge &amp;&amp; ash-forge launch vocal-forge --mode both --port 18940</pre></div>
+                    </div>
+                </div>
+
+                <div class="install-pane" id="pane-win">
                     <div class="terminal">
                         <div class="terminal-header">
                             <div class="terminal-dots">
@@ -1380,10 +1765,10 @@ haven-suite</pre></div>
                 </div>
 
                 <div class="download-bar">
-                    <a href="https://github.com/ssfdre38/haven-server-cs/releases/download/v2.1.3/HavenSuite-Setup-v2.1.3-win-x64.exe" data-gh-link="ssfdre38/haven-server-cs" data-gh-asset="setup-exe" data-gh-template="⬇ Windows Suite {ver}{size}" class="btn btn-glow">⬇ Windows Suite v2.1.3 · 61.2&nbsp;MB</a>
-                    <a href="https://github.com/ssfdre38/haven-server-cs/releases/download/v2.1.3/HavenSuite-v2.1.3-win-x64-portable.zip" data-gh-link="ssfdre38/haven-server-cs" data-gh-asset="portable-zip" data-gh-template="📦 Portable ZIP ({ver}{size})" class="btn btn-outline">📦 Portable ZIP (v2.1.3 · 63.5&nbsp;MB)</a>
-                    <a href="https://github.com/ssfdre38/haven-ai-studio-android/releases/download/v1.2.0/HavenAIStudio-v1.2.0.apk" data-gh-link="ssfdre38/haven-ai-studio-android" data-gh-asset="apk" data-gh-template="📱 Android APK {ver}{size}" class="btn btn-outline">📱 Android APK v1.2.0 · 14.2&nbsp;MB</a>
-                    <a href="https://github.com/ssfdre38/haven-server-cs/releases/latest" target="_blank" data-gh-link="ssfdre38/haven-server-cs" data-gh-asset="release" data-gh-template="All {ver} Assets (.deb/.rpm/macOS) ↗" class="btn btn-outline">All v2.1.3 Assets (.deb/.rpm/macOS) ↗</a>
+                    <a href="https://github.com/ash-forge/ash-forge/releases/latest" target="_blank" data-gh-link="ash-forge/ash-forge" data-gh-asset="setup-exe" data-gh-template="⬇ Ash Forge Hub {ver}{size}" class="btn btn-glow">⬇ Ash Forge Hub v1.1.0</a>
+                    <a href="https://github.com/ash-forge/vocal-forge/releases/latest" target="_blank" data-gh-link="ash-forge/vocal-forge" data-gh-asset="setup-exe" data-gh-template="🎙️ Vocal Forge {ver}{size}" class="btn btn-outline">🎙️ Vocal Forge v0.3.0</a>
+                    <a href="https://github.com/ash-forge/diffusion-forge/releases/latest" target="_blank" data-gh-link="ash-forge/diffusion-forge" data-gh-asset="setup-exe" data-gh-template="🔥 Diffusion Forge {ver}{size}" class="btn btn-outline">🔥 Diffusion Forge v0.5.0</a>
+                    <a href="https://github.com/ash-forge/lora-forge/releases/latest" target="_blank" data-gh-link="ash-forge/lora-forge" data-gh-asset="setup-exe" data-gh-template="🧪 LoRA Forge {ver}{size}" class="btn btn-outline">🧪 LoRA Forge v0.4.4</a>
                 </div>
             </div>
         </div>
@@ -1393,12 +1778,12 @@ haven-suite</pre></div>
         <div class="container">
             <a href="#" class="footer-logo">Ash Forge</a>
             <div class="social-links">
+                <a href="https://github.com/ash-forge/vocal-forge" target="_blank">Vocal Forge</a>
+                <a href="https://github.com/ash-forge/diffusion-forge" target="_blank">Diffusion Forge</a>
+                <a href="https://github.com/ash-forge/lora-forge" target="_blank">LoRA Forge</a>
+                <a href="https://github.com/ash-forge/model-studio-ide" target="_blank">ModelStudio IDE</a>
                 <a href="https://haven.barrersoftware.com" target="_blank">Haven AI Portal</a>
-                <a href="https://github.com/ash-forge" target="_blank">Ash Forge GitHub</a>
-                <a href="https://github.com/ssfdre38/haven-server-cs" target="_blank">Haven Server CS</a>
-                <a href="https://barrersoftware.com/products.html" target="_blank">Barrer Products</a>
                 <a href="https://grey-liquid.com" target="_blank">Grey Liquid Labs</a>
-                <a href="https://ollama.com/ssfdre38" target="_blank">Ollama Models</a>
                 <a href="https://discord.gg/DCYC2fFQQ6" target="_blank">Discord Server</a>
             </div>
             <p class="copyright">&copy; 2026 Ash Forge &middot; Barrer Software. Open-source under AGPLv3 / MIT with Commercial &amp; OEM licensing. Built for total user sovereignty.</p>
@@ -1444,6 +1829,215 @@ haven-suite</pre></div>
 
     <script>
         (function() {
+            // Interactive First-Time Model Builder Guide (synced live from GitHub guides.json with instant local fallback)
+            const DEFAULT_TRACKS = [
+                {
+                    id: 'vocal-forge', studioId: 'vocal-forge', icon: '🎙️', accentHex: '#38BDF8',
+                    shortTitle: 'First Voice Model', goalLabel: 'Build My Own Voice Model',
+                    difficulty: 'Beginner Friendly', estimatedTime: '15–30 min demo · CPU or GPU',
+                    outputArtifact: 'HavenVoiceBundle (.safetensors) & GGUF v3 (Q8_0 / BF16)',
+                    whatYouBuild: 'Turn 5 to 20 minutes of your own speaking or singing into a standalone voice weights file. Your recordings never leave your PC, and the finished model runs offline forever.',
+                    dataRecipe: {
+                        headline: '5–20 minutes of clean speech or singing',
+                        formats: '.wav, .m4a, .mp3, or .flac (phone or USB mic in a quiet room)',
+                        sweetSpot: '30–120 short clips (3–12s each) with matching text transcripts',
+                        avoid: 'Background music, loud AC/fan hum, mic clipping, or overlapping voices'
+                    },
+                    starterPreset: { name: 'Safe First Voice (Quick Starter)', summary: '24 kHz mono · Flow-Matching Acoustic DiT · HavenNeuralVocoder · Q8_0 GGUF' },
+                    steps: [
+                        { stepNumber: 1, title: 'Install & Open Vocal Forge', summary: 'Install the SHA-256 verified studio inside Ash Forge and create a workspace.', proTip: 'Keep 4 GB free for audio shards and checkpoints.' },
+                        { stepNumber: 2, title: 'Record or Drop In Your Audio', summary: 'Record live or import .wav/.m4a/.mp3/.flac clips; Vocal Forge auto-normalizes to 24 kHz and trims silence.', proTip: '5 minutes of crisp room audio beats 2 hours of echoey recordings.' },
+                        { stepNumber: 3, title: 'Profile Vocal Range & Build Shards', summary: 'Map your pitch floor, ceiling, and verified clip-to-text pairs automatically.', proTip: 'Accurate transcripts are the #1 key to natural, non-robotic voices.' },
+                        { stepNumber: 4, title: 'Train Your Voice Weights', summary: 'Run the local Quick Starter on CPU/GPU or emit a 1-click CUDA / Cloud TPU kernel for full runs.', proTip: 'Save checkpoints along the way so you can audition and pick the clearest one.' },
+                        { stepNumber: 5, title: 'Export Portable .safetensors & GGUF v3', summary: 'Package your finished voice into HavenVoiceBundle or compact Q8_0 GGUF.', proTip: 'Q8_0 cuts size nearly in half while keeping vocal warmth intact.' }
+                    ],
+                    commonMistakes: [
+                        { trap: 'Echoey rooms or fan noise', whyItHurts: 'Weights memorize reverb and hiss as part of your voice.', howForgePreventsIt: 'Audio Lab checks clipping, loudness, and silence before training.' },
+                        { trap: 'Mismatched transcripts', whyItHurts: 'Alignment drifts and produces garbled or robotic cadence.', howForgePreventsIt: 'Dataset Foundry validates clip duration vs text length.' },
+                        { trap: 'Quitting at step 50', whyItHurts: 'Early weights sound rough before the vocoder converges.', howForgePreventsIt: 'Quick Demo verifies your data fast, then 1-click CUDA/TPU scales up.' }
+                    ],
+                    whereToRun: 'Load your .gguf or HavenVoiceBundle straight into Haven Server, Haven Studio, or local TTS runners.'
+                },
+                {
+                    id: 'lora-forge', studioId: 'lora-forge', icon: '🧪', accentHex: '#A78BFA',
+                    shortTitle: 'First Image / Video LoRA', goalLabel: 'Teach an AI My Art Style or Character',
+                    difficulty: 'Beginner Friendly', estimatedTime: '20–45 min GPU · Cloud TPU ready',
+                    outputArtifact: 'Compact Kohya-compatible .safetensors LoRA (20–150 MB)',
+                    whatYouBuild: 'Train a compact LoRA weights patch (20–150 MB) that teaches SD 1.5, SDXL, Pony, FLUX.1, or Wan video models your exact art style, character, or product.',
+                    dataRecipe: {
+                        headline: '15–40 crisp, varied images (or 10–25 video clips)',
+                        formats: '.png, .jpg, .webp (or .mp4 for Wan / LTX-2 video LoRAs)',
+                        sweetSpot: 'Same subject across different angles, lighting, and backgrounds (512–1024px)',
+                        avoid: 'Watermarks, blurry screenshots, near-duplicate bursts, or missing captions'
+                    },
+                    starterPreset: { name: 'Safe First LoRA (Rank 16 · Cosine LR)', summary: 'Perceptual Dedup + WD14 Captioning · Rank 16 / Alpha 16 · LR 1e-4 · .safetensors' },
+                    steps: [
+                        { stepNumber: 1, title: 'Install & Launch LoRA Forge', summary: 'Install via Ash Forge and open Desktop Studio or Web UI.', proTip: 'Dataset prep & WD14 captioning run great even on CPU-only PCs.' },
+                        { stepNumber: 2, title: 'Import & Deduplicate Images', summary: 'Run perceptual deduplication to strip near-identical photos automatically.', proTip: '20 diverse, crisp images beat 200 repetitive shots.' },
+                        { stepNumber: 3, title: 'Auto-Caption & Set Trigger Word', summary: 'Generate WD14 / Vision LLM captions and add one unique trigger word.', proTip: 'Caption backgrounds and outfits so they stay flexible when prompting.' },
+                        { stepNumber: 4, title: 'Train With Safe Rank-16 Preset', summary: 'Train on local CUDA GPU or export a 1-click Cloud TPU / GPU run.', proTip: 'Save checkpoints every 2–3 epochs — epoch 6–8 is often the sweet spot.' },
+                        { stepNumber: 5, title: 'Drop .safetensors Into Your Generator', summary: 'Test at strength 0.7–0.9 with your trigger word in Haven Diffusion or ComfyUI.', proTip: 'If outputs look stiff, roll back one earlier checkpoint.' }
+                    ],
+                    commonMistakes: [
+                        { trap: 'Duplicate photos in dataset', whyItHurts: 'Causes baked-in overfitting to one pose.', howForgePreventsIt: 'Built-in perceptual deduplication catches duplicates up front.' },
+                        { trap: 'Uncaptioned backgrounds', whyItHurts: 'Backgrounds get glued permanently to your trigger word.', howForgePreventsIt: 'One-click WD14 ONNX & Vision LLM captioning.' },
+                        { trap: 'Learning rate too high', whyItHurts: 'Burns weights into neon artifacts quickly.', howForgePreventsIt: 'Safe Cosine LR starter presets guard against frying weights.' }
+                    ],
+                    whereToRun: 'Drop your Kohya .safetensors LoRA into Haven Diffusion, ComfyUI, Forge, or Automatic1111.'
+                },
+                {
+                    id: 'diffusion-forge', studioId: 'diffusion-forge', icon: '🔥', accentHex: '#F59E0B',
+                    shortTitle: 'From-Scratch Image Model', goalLabel: 'Build My Own Image Model From Zero',
+                    difficulty: 'Intermediate (Guided)', estimatedTime: '1–3 hrs focused domain',
+                    outputArtifact: 'Clean-Room HavenBundle + GGUF v3 Image Weights',
+                    whatYouBuild: 'Train a 100% clean-room image diffusion model from randomly initialized weights — your own KL-VAE, text bridge, and Rectified Flow DiT trained strictly on your data.',
+                    dataRecipe: {
+                        headline: '200+ clean captioned images for a focused domain',
+                        formats: '.png, .jpg, .webp paired with captions (auto-captioned inside studio)',
+                        sweetSpot: 'One clear visual domain first: sprites, icons, landscapes, textures, or renders',
+                        avoid: 'Tiny thumbnails (<256px), uncurated dumps, or starting at 1024px on day 1'
+                    },
+                    starterPreset: { name: 'First Clean-Room Domain Model (4-ch VAE + DiT)', summary: '256px→512px Progressive · .dflat FP16 Latent Cache · CUDA / Vulkan / AVX2' },
+                    steps: [
+                        { stepNumber: 1, title: 'Install & Launch Diffusion Forge', summary: 'Install from Ash Forge with 20+ GB workspace space.', proTip: 'Native CUDA, Vulkan SPIR-V, and AVX2 kernels with zero Python setup.' },
+                        { stepNumber: 2, title: 'Curate & Caption a Focused Domain', summary: 'Gather 200+ consistent images and run built-in WD14 ONNX captioning.', proTip: 'A focused domain validates the full loop fast and looks great early.' },
+                        { stepNumber: 3, title: 'Train KL-VAE & .dflat FP16 Cache', summary: 'Train your visual compressor and pre-cache FP16 latents to disk.', proTip: '.dflat caching removes image decode overhead and accelerates DiT training.' },
+                        { stepNumber: 4, title: 'Train Rectified Flow DiT Weights', summary: 'Start at 256px to watch shapes emerge from noise, then step up to 512px.', proTip: 'Live preview galleries let you see convergence step by step.' },
+                        { stepNumber: 5, title: 'Export HavenBundle & GGUF v3', summary: 'Package VAE + Text Encoder + DiT into one clean-room offline model.', proTip: 'Keep your dataset hash alongside the bundle for full provenance.' }
+                    ],
+                    commonMistakes: [
+                        { trap: 'Starting at 1024px on day 1', whyItHurts: '16× slower feedback while learning.', howForgePreventsIt: 'Progressive 256px → 512px workflow validates quickly.' },
+                        { trap: 'Skipping .dflat latent caching', whyItHurts: 'Wastes GPU cycles re-encoding raw PNGs every epoch.', howForgePreventsIt: 'Built-in 1-click .dflat FP16 latent cache.' },
+                        { trap: 'Using only 15 images for a base model', whyItHurts: 'Not enough variety to learn geometry from scratch.', howForgePreventsIt: 'Ash Forge guides tiny sets to LoRA Forge and larger sets here.' }
+                    ],
+                    whereToRun: 'Run your clean-room model locally in Haven Diffusion (haven-diff-server) or inspect tensors in ModelStudio IDE.'
+                },
+                {
+                    id: 'model-studio-ide', studioId: 'model-studio-ide', icon: '🔬', accentHex: '#34D399',
+                    shortTitle: 'First Custom LLM Weights', goalLabel: 'Craft, Merge & Quantize My Own LLM',
+                    difficulty: 'Beginner to Pro', estimatedTime: '5–20 min · CPU or GPU',
+                    outputArtifact: 'Custom GGUF / SafeTensors LLM + Verified Chat Template',
+                    whatYouBuild: 'Demystify Large Language Models completely. Open 400+ GB checkpoints in <309ms with zero-copy memory mapping, inspect every tensor, SLERP-merge compatible models, fix chat templates, and quantize for home hardware.',
+                    dataRecipe: {
+                        headline: 'Any .gguf, .safetensors, or .onnx checkpoint (start 1B–8B)',
+                        formats: '.gguf, .safetensors, .onnx opened via zero-copy MemoryMappedFile',
+                        sweetSpot: 'Start with a 1B–8B model so merging and quantization finishes in minutes',
+                        avoid: 'Merging mismatched architectures or quantizing tiny 1B models down to 2-bit'
+                    },
+                    starterPreset: { name: 'First Custom LLM (Inspect → Template → Q8_0 / Q4_K_M)', summary: 'Zero-Copy Inspector · Safe SLERP Merge · Jinja2 Chat Template · GGUF Export' },
+                    steps: [
+                        { stepNumber: 1, title: 'Install & Open ModelStudio IDE', summary: 'Zero-Python install directly from Ash Forge.', proTip: 'Zero-copy mapping inspects huge models without filling your RAM.' },
+                        { stepNumber: 2, title: 'Open & Inspect Your First Checkpoint', summary: 'Explore layer shapes, parameter counts, quantization types, and tokenizer.', proTip: 'Seeing the actual tensor map removes all mystery from how LLMs work.' },
+                        { stepNumber: 3, title: 'Verify or Edit Jinja2 Chat Template', summary: 'Check system prompt wrappers, stop tokens, and tool-calling markers visually.', proTip: 'Broken end-of-turn tokens are the #1 cause of infinite rambling.' },
+                        { stepNumber: 4, title: 'SLERP Merge or Quantize Weights', summary: 'Blend compatible models or compress FP16/BF16 down to Q8_0 / Q4_K_M.', proTip: 'Q8_0 is near-lossless at half size; Q4_K_M fits larger models in home VRAM.' },
+                        { stepNumber: 5, title: 'Export & Serve Locally', summary: 'Save your custom GGUF and run immediately in haven.cpp, Haven, or Ollama.', proTip: 'Test 5–10 quick sanity prompts right after export.' }
+                    ],
+                    commonMistakes: [
+                        { trap: 'Broken chat template / stop token', whyItHurts: 'Even great weights ramble endlessly if prompt tokens mismatch.', howForgePreventsIt: 'Visual Jinja2 template editor sits right beside model metadata.' },
+                        { trap: 'Merging different architectures', whyItHurts: 'SLERP requires identical layer counts and tensor shapes.', howForgePreventsIt: 'ModelStudio validates tensor shapes before writing bytes.' },
+                        { trap: 'Over-quantizing tiny models to 2-bit', whyItHurts: 'Small 1B–3B models lose reasoning sharply below 4-bit.', howForgePreventsIt: 'Clear presets highlight Q8_0 and Q4_K_M sweet spots.' }
+                    ],
+                    whereToRun: 'Serve your custom GGUF natively in haven.cpp, Haven Server, Ollama, or llama.cpp.'
+                }
+            ];
+
+            let activeTracks = DEFAULT_TRACKS;
+            let activeTrackId = 'vocal-forge';
+
+            function escHtml(s) {
+                return String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+            }
+
+            function renderPlaybook() {
+                const picker = document.getElementById('af-goal-picker');
+                if (!picker) return;
+                picker.innerHTML = activeTracks.map(t => `
+                    <button class="goal-btn ${t.id === activeTrackId ? 'active' : ''}" data-track="${escHtml(t.id)}" role="tab" aria-selected="${t.id === activeTrackId}">
+                        <div class="goal-btn-top">
+                            <span class="goal-icon">${escHtml(t.icon)}</span>
+                            <span class="ver-pill" style="font-size:0.66rem;">${escHtml((t.difficulty || '').replace(' (Step-by-Step Guided)', ' · Guided'))}</span>
+                        </div>
+                        <span class="goal-title">${escHtml(t.shortTitle)}</span>
+                        <span class="goal-meta">${escHtml(t.estimatedTime)}</span>
+                    </button>`).join('');
+
+                picker.querySelectorAll('.goal-btn').forEach(btn => {
+                    btn.addEventListener('click', () => {
+                        activeTrackId = btn.dataset.track;
+                        renderPlaybook();
+                    });
+                });
+
+                const t = activeTracks.find(x => x.id === activeTrackId) || activeTracks[0];
+                if (!t) return;
+
+                document.getElementById('af-playbook-top').innerHTML = `
+                    <div>
+                        <div style="display:flex;align-items:center;gap:0.65rem;margin-bottom:0.25rem;">
+                            <span style="font-size:1.75rem;line-height:1;">${escHtml(t.icon)}</span>
+                            <h3 style="font-size:1.42rem;font-weight:800;letter-spacing:-0.02em;">${escHtml(t.goalLabel)}</h3>
+                        </div>
+                        <div style="font-size:0.88rem;color:var(--secondary-light);font-weight:600;">
+                            Studio: ${escHtml(t.studioId)} · ${escHtml(t.estimatedTime)} · Output: ${escHtml(t.outputArtifact)}
+                        </div>
+                    </div>
+                    <span class="ver-pill green">${escHtml(t.difficulty)}</span>`;
+
+                document.getElementById('af-playbook-left').innerHTML = `
+                    <div class="guide-subcard">
+                        <span class="guide-kicker" style="color:var(--primary-light);">What You'll Actually Build</span>
+                        <p style="font-size:0.92rem;color:#e2e8f0;line-height:1.58;">${escHtml(t.whatYouBuild)}</p>
+                    </div>
+                    <div class="guide-subcard">
+                        <span class="guide-kicker">Data Recipe · What to Gather</span>
+                        <div style="font-size:1rem;font-weight:700;margin-bottom:0.45rem;">${escHtml(t.dataRecipe.headline)}</div>
+                        <div style="font-size:0.85rem;color:var(--text-secondary);margin-bottom:0.35rem;"><strong style="color:#e2e8f0;">Formats:</strong> ${escHtml(t.dataRecipe.formats)}</div>
+                        <div style="font-size:0.85rem;color:var(--emerald-light);margin-bottom:0.35rem;"><strong>Sweet Spot:</strong> ${escHtml(t.dataRecipe.sweetSpot)}</div>
+                        <div style="font-size:0.84rem;color:#fda4af;"><strong>Avoid:</strong> ${escHtml(t.dataRecipe.avoid)}</div>
+                    </div>
+                    <div class="guide-subcard" style="border-color:rgba(16,185,129,0.28);background:rgba(16,185,129,0.06);">
+                        <span class="guide-kicker" style="color:var(--emerald-light);">Safe First-Run Starter Preset</span>
+                        <div style="font-size:0.94rem;font-weight:700;margin-bottom:0.25rem;">${escHtml(t.starterPreset.name)}</div>
+                        <div style="font-family:var(--font-code);font-size:0.78rem;color:var(--text-secondary);">${escHtml(t.starterPreset.summary)}</div>
+                    </div>`;
+
+                document.getElementById('af-playbook-right').innerHTML = `
+                    <span class="guide-kicker" style="color:var(--primary-light);margin-bottom:0.65rem;">5 Clear Steps From Zero to Portable Weights</span>
+                    <ol class="step-list">
+                        ${(t.steps || []).map(st => `
+                            <li class="step-row">
+                                <div class="step-num">${st.stepNumber}</div>
+                                <div>
+                                    <h4>${escHtml(st.title)}</h4>
+                                    <p>${escHtml(st.summary)}</p>
+                                    <div class="tip">💡 Tip: ${escHtml(st.proTip)}</div>
+                                </div>
+                            </li>`).join('')}
+                    </ol>`;
+
+                document.getElementById('af-playbook-traps').innerHTML = (t.commonMistakes || []).map(m => `
+                    <div class="trap-box">
+                        <strong>⚠️ Trap: ${escHtml(m.trap)}</strong>
+                        <div class="why">${escHtml(m.whyItHurts)}</div>
+                        <div class="fix">🛡️ ${escHtml(m.howForgePreventsIt)}</div>
+                    </div>`).join('');
+
+                document.getElementById('af-playbook-where').innerHTML = `🚀 <strong>Where Your Weights Run:</strong> ${escHtml(t.whereToRun)}`;
+            }
+
+            renderPlaybook();
+
+            // Transparently hydrate from live GitHub guides.json if reachable (never blocks initial render)
+            fetch('https://raw.githubusercontent.com/ash-forge/ash-forge/main/guides.json')
+                .then(r => r.ok ? r.json() : null)
+                .then(data => {
+                    if (data && Array.isArray(data.tracks) && data.tracks.length >= 4) {
+                        activeTracks = data.tracks;
+                        renderPlaybook();
+                    }
+                })
+                .catch(() => {});
+
             // Mobile nav toggle
             const toggle = document.getElementById('menu-toggle');
             const navLinks = document.getElementById('nav-links');
