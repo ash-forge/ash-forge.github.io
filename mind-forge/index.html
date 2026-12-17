@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mind Forge — LLM &amp; Universal 400 GB Zero-Copy Weights Foundry | Ash Forge</title>
+    <meta name="description" content="Flagship Ash Forge LLM creation studio &amp; universal weights foundry (formerly ModelStudio IDE). Opens 400+ GB GGUF, SafeTensors, and ONNX checkpoints in under 309 ms via zero-copy MemoryMappedFile with precision quantization, SLERP model merging, visual Jinja2 chat template editing, and direct Haven / Ollama / HF export.">
+    <meta name="theme-color" content="#34D399">
+    <link rel="canonical" href="https://ash-forge.com/mind-forge/">
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Ash Forge">
+    <meta property="og:url" content="https://ash-forge.com/mind-forge/">
+    <meta property="og:title" content="🧠 Mind Forge — LLM &amp; Universal 400 GB Zero-Copy Weights Foundry">
+    <meta property="og:description" content="Flagship Ash Forge LLM creation studio &amp; universal weights foundry (formerly ModelStudio IDE). Opens 400+ GB GGUF, SafeTensors, and ONNX checkpoints in under 309 ms via zero-copy MemoryMappedFile with precision quantization, SLERP model merging, visual Jinja2 chat template editing, and direct Haven / Ollama / HF export.">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/assets/site.css">
+</head>
+<body>
+    <div class="grid-bg"></div>
+    <div class="glow-orb" style="top:-8%;right:-10%;background:radial-gradient(circle,#34D39922,transparent 70%);"></div>
+
+    <header>
+        <div class="container">
+            <nav>
+                <a href="/" class="logo">
+                    <img src="/favicon.svg" alt="" class="logo-mark" width="30" height="30">
+                    Ash Forge <span>/ Mind Forge</span>
+                </a>
+                <div class="nav-links" id="nav-links">
+                    <a href="/#studios">All 10 Studios</a>
+                    <a href="/guides/">Builder Guides</a>
+                    <a href="/ecosystem/">Haven Runtime</a>
+                    <a href="https://grey-liquid.com/foundry.html#mind-forge" target="_blank">Tech Specs ↗</a>
+                    <a href="https://github.com/ash-forge/mind-forge" class="btn-nav" target="_blank">GitHub ↗</a>
+                </div>
+                <button class="menu-toggle" id="menu-toggle" aria-label="Toggle Menu">☰</button>
+            </nav>
+        </div>
+    </header>
+
+    <section class="page-hero">
+        <div class="container">
+            <a href="https://github.com/ash-forge/mind-forge/releases/latest" target="_blank" data-gh-link="ash-forge/mind-forge" data-gh-asset="release" class="hero-tag" style="border-color:#34D39966;">
+                <span class="pulse-dot" style="background:#34D399;box-shadow:0 0 10px #34D399;"></span>
+                <span data-gh-version="ash-forge/mind-forge" data-gh-template="Mind Forge {ver} · Zero-NuGet .NET 10 · Port 18920 ↗">Mind Forge v2.1.0 · Zero-NuGet .NET 10 · Port 18920 ↗</span>
+            </a>
+            <h1>🧠 Mind Forge</h1>
+            <p style="font-size:1.2rem;font-weight:700;color:#34D399;margin-bottom:0.8rem;">LLM &amp; Universal 400 GB Zero-Copy Weights Foundry</p>
+            <p class="hero-desc">Flagship Ash Forge LLM creation studio &amp; universal weights foundry (formerly ModelStudio IDE). Opens 400+ GB GGUF, SafeTensors, and ONNX checkpoints in under 309 ms via zero-copy MemoryMappedFile with precision quantization, SLERP model merging, visual Jinja2 chat template editing, and direct Haven / Ollama / HF export.</p>
+            <div class="cta-group">
+                <a href="https://github.com/ash-forge/mind-forge/releases/latest" target="_blank" data-gh-link="ash-forge/mind-forge" data-gh-asset="setup-exe" data-gh-template="⬇ Download Windows ({ver}{size})" class="btn btn-glow">⬇ Download Windows (v2.1.0)</a>
+                <a href="https://github.com/ash-forge/mind-forge/releases/latest" target="_blank" data-gh-link="ash-forge/mind-forge" data-gh-asset="linux-tar" data-gh-template="🐧 Linux x64 ({ver}{size})" class="btn btn-outline">🐧 Linux x64 (v2.1.0)</a>
+                <a href="https://github.com/ash-forge/mind-forge" target="_blank" class="btn btn-outline">GitHub Repo ↗</a>
+                
+            </div>
+            <div class="metrics-strip" style="margin-top:2rem;">
+                <div class="metric-box"><div class="metric-val" style="font-size:1.25rem;">400 GB &lt;309 ms</div><div class="metric-lbl">Mind Forge</div></div>
+<div class="metric-box"><div class="metric-val" style="font-size:1.25rem;">Zero-Copy MMF</div><div class="metric-lbl">Mind Forge</div></div>
+<div class="metric-box"><div class="metric-val" style="font-size:1.25rem;">SLERP &amp; Quant</div><div class="metric-lbl">Mind Forge</div></div>
+<div class="metric-box"><div class="metric-val" style="font-size:1.25rem;">MIT License</div><div class="metric-lbl">Mind Forge</div></div>
+            </div>
+        </div>
+    </section>
+
+    <section class="ecosystem" style="padding-top:1.5rem;">
+        <div class="container">
+            <div class="section-header" style="margin-bottom:2rem;">
+                <span class="section-eyebrow">Core Engineering Capabilities</span>
+                <h2>What Mind Forge Delivers Locally</h2>
+            </div>
+            <div class="grid-3" style="margin-bottom:3.5rem;">
+                <article class="card"><div><h3>⚡ 400 GB Zero-Copy Inspection</h3><p style="margin-bottom:0;">Memory-maps massive GGUF, SafeTensors, and ONNX checkpoints in &lt;309 ms without loading tensors eagerly into RAM.</p></div></article>
+<article class="card"><div><h3>🔀 Safe SLERP Merging &amp; Quantization</h3><p style="margin-bottom:0;">Validates tensor shapes before writing a single byte, merges compatible architectures cleanly, and quantizes down to Q8_0 / Q4_K_M.</p></div></article>
+<article class="card"><div><h3>📝 Visual Jinja2 Chat Template Editor</h3><p style="margin-bottom:0;">Inspect and repair system wrappers, tool-calling tags, and EOS stop tokens directly beside model metadata.</p></div></article>
+            </div>
+
+            <div class="playbook-grid">
+                <div>
+                    <span class="section-eyebrow">Workflow</span>
+                    <h2 style="font-size:1.65rem;font-weight:800;margin-bottom:1.1rem;">How It Works</h2>
+                    <ol class="step-list">
+                        <li class="step-row"><div class="step-num">1</div><div><p style="color:var(--text-primary);font-size:0.94rem;">Open any .gguf, .safetensors, or .onnx checkpoint instantaneously via zero-copy MemoryMappedFile.</p></div></li>
+<li class="step-row"><div class="step-num">2</div><div><p style="color:var(--text-primary);font-size:0.94rem;">Audit tensor layouts, quantization dtypes, parameter counts, and tokenizer vocabulary.</p></div></li>
+<li class="step-row"><div class="step-num">3</div><div><p style="color:var(--text-primary);font-size:0.94rem;">Verify or edit the Jinja2 chat template and EOS stop markers so inference never rambles.</p></div></li>
+<li class="step-row"><div class="step-num">4</div><div><p style="color:var(--text-primary);font-size:0.94rem;">SLERP-merge or quantize weights, then validate pass rates &amp; blind Elo in Arena Forge before serving in haven.cpp.</p></div></li>
+                    </ol>
+                </div>
+                <div>
+                    <span class="section-eyebrow">Quick Launch &amp; CLI</span>
+                    <h2 style="font-size:1.65rem;font-weight:800;margin-bottom:1.1rem;">Run Desktop, Web, or Headless</h2>
+                    <div class="terminal">
+                        <div class="terminal-header">
+                            <div class="terminal-dots"><div class="dot dot-red"></div><div class="dot dot-yellow"></div><div class="dot dot-green"></div><div class="terminal-title">mind-forge · Port 18920 · MIT</div></div>
+                            <button class="copy-btn" data-copy="code-studio">Copy</button>
+                        </div>
+                        <div class="terminal-body"><pre id="code-studio" class="terminal-output"># Launch Mind Forge Desktop Studio (Windows)
+MindForge.exe
+
+# Or install directly via Ash Forge Hub
+ash-forge install mind-forge &amp;&amp; ash-forge launch mind-forge</pre></div>
+                    </div>
+                </div>
+            </div>
+
+            <div style="margin-top:3.5rem;padding-top:2rem;border-top:1px solid var(--border);">
+                <span class="section-eyebrow">Explore All 10 Ash Forge Studios</span>
+                <div class="studio-strip">
+                    <a href="/data-forge/" class="studio-chip">🗄️ Data Forge</a>
+<a href="/mind-forge/" class="studio-chip current">🧠 Mind Forge</a>
+<a href="/diffusion-forge/" class="studio-chip">🔥 Diffusion Forge</a>
+<a href="/lora-forge/" class="studio-chip">🧪 LoRA Forge</a>
+<a href="/vocal-forge/" class="studio-chip">🎙️ Vocal Forge</a>
+<a href="/musical-forge/" class="studio-chip">🎵 Musical Forge</a>
+<a href="/video-forge/" class="studio-chip">🎬 Video Forge</a>
+<a href="/mesh-forge/" class="studio-chip">🧊 Mesh Forge</a>
+<a href="/avatar-forge/" class="studio-chip">🧍 Avatar Forge</a>
+<a href="/arena-forge/" class="studio-chip">⚔️ Arena Forge</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <a href="/" class="footer-logo">Ash Forge</a>
+            <div class="social-links">
+                <a href="/">Home</a>
+                <a href="/guides/">Builder Guides</a>
+                <a href="/ecosystem/">Haven Runtime</a>
+                <a href="https://github.com/ash-forge/mind-forge" target="_blank">Mind Forge GitHub ↗</a>
+                <a href="https://grey-liquid.com/foundry.html" target="_blank">Grey Liquid Specs ↗</a>
+                <a href="https://discord.gg/DCYC2fFQQ6" target="_blank">Discord</a>
+            </div>
+            
+            <p class="copyright" style="margin-top:0.8rem;">&copy; 2026 Ash Forge &middot; Barrer Software. Licensed under MIT.</p>
+        </div>
+    </footer>
+
+    <script src="/assets/site.js" defer></script>
+    <script src="/assets/release-sync.js" defer></script>
+</body>
+</html>

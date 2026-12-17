@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Haven AI Runtime Stack &amp; Architecture — Ash Forge</title>
+    <meta name="description" content="Deploy forged Ash Forge weights into Haven Server CS, Haven C++ (9,871 tok/s TPU), Haven Diffusion, Haven AI Studio Android, Compute Grid v2, Mesh VPNs &amp; 64-bit HMB vaults.">
+    <link rel="canonical" href="https://ash-forge.com/ecosystem/">
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Haven AI Runtime Stack &amp; Architecture — Ash Forge">
+    <meta property="og:description" content="Bare-metal ISO C++20 and .NET 10 runtimes that serve weights forged inside Ash Forge.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/assets/site.css">
+</head>
+<body>
+    <div class="grid-bg"></div>
+    <div class="glow-orb" style="top:-8%;right:-12%;background:radial-gradient(circle,rgba(6,182,212,0.12),transparent 70%);"></div>
+
+    <header>
+        <div class="container">
+            <nav>
+                <a href="/" class="logo">
+                    <img src="/favicon.svg" alt="" class="logo-mark" width="30" height="30">
+                    Ash Forge <span>/ Haven Runtime</span>
+                </a>
+                <div class="nav-links" id="nav-links">
+                    <a href="/#studios">10 Studios</a>
+                    <a href="/guides/">Builder Guides</a>
+                    <a href="/ecosystem/" class="active">Haven Runtime</a>
+                    <a href="/#install">Quick Install</a>
+                    <a href="https://haven.barrersoftware.com" target="_blank">Haven Portal ↗</a>
+                    <a href="https://github.com/ash-forge" class="btn-nav" target="_blank">GitHub ↗</a>
+                </div>
+                <button class="menu-toggle" id="menu-toggle" aria-label="Toggle Menu">☰</button>
+            </nav>
+        </div>
+    </header>
+
+    <section class="page-hero">
+        <div class="container">
+            <span class="section-eyebrow">Connected Bare-Metal Runtimes &amp; Open Models</span>
+            <h1>Haven AI Runtime <span class="gradient-text">&amp; Architecture</span></h1>
+            <p class="hero-desc">Clean separation by design: <strong>Ash Forge</strong> studios create and certify portable weights, while bare-metal <strong>Haven AI Suite</strong> &amp; <strong>Sanctuary</strong> runtimes serve them across single workstations, Android phones, or multi-node GPU/TPU grids.</p>
+        </div>
+    </section>
+
+    <section class="ecosystem" style="padding-top:1.5rem;">
+        <div class="container">
+            <div class="filter-bar" data-filter-bar="#eco-grid .card" role="tablist">
+                <button class="filter-btn active" data-filter="all">All (6)</button>
+                <button class="filter-btn" data-filter="suite">Haven Runtimes (4)</button>
+                <button class="filter-btn" data-filter="models">Open Models &amp; Memory (2)</button>
+            </div>
+
+            <div class="grid-ecosystem" id="eco-grid">
+                <article class="card" data-cat="suite mobile">
+                    <div>
+                        <div class="card-top"><span class="card-icon">⬡</span><span class="ver-pill" data-gh-version="ssfdre38/haven-server-cs" data-gh-template="{ver} · Suite">v2.1.3 · Suite</span></div>
+                        <h3>Haven Server CS</h3>
+                        <p>Hardened <code>.NET 10</code> AI control plane uniting local LLMs, Diffusion, Antigravity CLI (<code>agy</code>), Dual-Mode WhatsApp + Discord/Telegram, Voice STT/TTS, Hybrid RAG, Compute Grid v2, Multi-Provider Mesh VPN, WAL-safe backups, and SHA-256 OTA updates.</p>
+                        <div class="card-tags"><span class="tag tag-active">Control Plane</span><span class="tag">OpenAI /v1/*</span><span class="tag">AGPLv3</span></div>
+                    </div>
+                    <div class="card-links">
+                        <a href="https://github.com/ssfdre38/haven-server-cs/releases/latest" data-gh-link="ssfdre38/haven-server-cs" data-gh-asset="setup-exe" data-gh-template="⬇ Setup {ver}" class="primary-link">⬇ Setup v2.1.3</a>
+                        <a href="https://github.com/ssfdre38/haven-server-cs" target="_blank">GitHub ↗</a>
+                        <a href="https://haven.barrersoftware.com" target="_blank">Haven Portal ↗</a>
+                    </div>
+                </article>
+
+                <article class="card" data-cat="suite">
+                    <div>
+                        <div class="card-top"><span class="card-icon">🏛️</span><span class="ver-pill green">ISO C++20 · TPU v6e</span></div>
+                        <h3>Haven C++ Engine</h3>
+                        <p>Bare-metal ISO C++20 LLM &amp; multimodal inference runtime. Vectorized AVX2/FMA GGUF kernels on consumer CPUs, native CUDA GPUs, and Google Cloud TPU v6e via direct OpenXLA PJRT (up to 9,871 tok/s) with SigLIP Vision and 64-bit HMB persistence.</p>
+                        <div class="card-tags"><span class="tag tag-active">LLM + Vision</span><span class="tag">CUDA / AVX2 / TPU</span><span class="tag">Zero Python</span></div>
+                    </div>
+                    <div class="card-links">
+                        <a href="https://github.com/ssfdre38/haven-cpp" target="_blank" class="primary-link">GitHub Repo ↗</a>
+                        <a href="https://grey-liquid.com/haven.html" target="_blank">TPU Benchmarks ↗</a>
+                    </div>
+                </article>
+
+                <article class="card" data-cat="suite">
+                    <div>
+                        <div class="card-top"><span class="card-icon">🎨</span><span class="ver-pill cyan" data-gh-version="ssfdre38/haven-diffusion" data-gh-template="{ver} · Zero-Dep">v0.7.0 · Zero-Dep</span></div>
+                        <h3>Haven Diffusion</h3>
+                        <p>100% clean-room, zero-dependency ISO C++20 diffusion engine &amp; embedded HTTP/SSE studio. Runs SD 1.5, SDXL, FLUX.1, and <code>HavenBundle</code> weights from Diffusion Forge with live Multi-LoRA stacking, img2img, inpainting, and ESRGAN upscaling.</p>
+                        <div class="card-tags"><span class="tag tag-active">Clean-Room C++20</span><span class="tag">Multi-LoRA</span><span class="tag">FlashAttn-2</span></div>
+                    </div>
+                    <div class="card-links">
+                        <a href="https://github.com/ssfdre38/haven-diffusion/releases/latest" target="_blank" data-gh-link="ssfdre38/haven-diffusion" data-gh-asset="release" data-gh-template="⬇ Release {ver} ↗" class="primary-link">⬇ Release v0.7.0 ↗</a>
+                        <a href="https://github.com/ssfdre38/haven-diffusion" target="_blank">GitHub ↗</a>
+                    </div>
+                </article>
+
+                <article class="card" data-cat="suite mobile">
+                    <div>
+                        <div class="card-top"><span class="card-icon">📱</span><span class="ver-pill green" data-gh-version="ssfdre38/haven-ai-studio-android" data-gh-template="{ver} · Android">v1.2.0 · Android</span></div>
+                        <h3>Haven AI Studio (Android)</h3>
+                        <p>Native Kotlin + Jetpack Compose mobile gateway with Mesh VPN FQDN-first QR pairing, live SSE streaming chat, Voice Mic STT &amp; Neural TTS, SigLIP Vision, Diffusion Studio, remote Model Hub downloads &amp; live Grid telemetry.</p>
+                        <div class="card-tags"><span class="tag tag-active">Kotlin Compose</span><span class="tag">Mesh QR Pairing</span><span class="tag">Voice STT/TTS</span></div>
+                    </div>
+                    <div class="card-links">
+                        <a href="https://github.com/ssfdre38/haven-ai-studio-android/releases/latest" data-gh-link="ssfdre38/haven-ai-studio-android" data-gh-asset="apk" data-gh-template="⬇ APK {ver}{size}" class="primary-link">⬇ APK v1.2.0</a>
+                        <a href="https://github.com/ssfdre38/haven-ai-studio-android" target="_blank">GitHub ↗</a>
+                    </div>
+                </article>
+
+                <article class="card" data-cat="models">
+                    <div>
+                        <div class="card-top"><span class="card-icon">🦙</span><span class="ver-pill amber">33K+ Downloads</span></div>
+                        <h3>Ava 26B MoE &amp; G4 Turbo</h3>
+                        <p>Sovereign open-weights model family ready for 1-click download in Haven's Model Hub. Combines Ava 4.5 26B-A4B MoE reasoning with vision-preserved Gemma 4 / 4.5 <code>IQ4_XS</code> quantizations delivering 51%+ faster consumer CPU speeds.</p>
+                        <div class="card-tags"><span class="tag tag-active">Open Weights</span><span class="tag">Vision-Preserved</span><span class="tag">GGUF / IQ4_XS</span></div>
+                    </div>
+                    <div class="card-links">
+                        <a href="https://g4turbo.com" target="_blank" class="primary-link">g4turbo.com ↗</a>
+                        <a href="https://huggingface.co/ssfdre38/ava" target="_blank">Ava 26B (HF) ↗</a>
+                        <a href="https://ollama.com/ssfdre38" target="_blank">Ollama Hub ↗</a>
+                    </div>
+                </article>
+
+                <article class="card" data-cat="models mobile">
+                    <div>
+                        <div class="card-top"><span class="card-icon">🧠</span><span class="ver-pill green">MIT · 64-Bit Bus</span></div>
+                        <h3>64-Bit HMB Memory Vault</h3>
+                        <p>Direct-indexed 64-bit binary cognitive memory standard eliminating AI amnesia across companions and multi-agent swarms. Partitions Core Identity, Episodic, Semantic, and Emotional anchors with sub-millisecond recall.</p>
+                        <div class="card-tags"><span class="tag tag-active">Zero-Copy .hmb</span><span class="tag">Cross-Channel</span><span class="tag">MIT</span></div>
+                    </div>
+                    <div class="card-links">
+                        <a href="https://github.com/barrersoftware/hmb" target="_blank" class="primary-link">GitHub Repo ↗</a>
+                        <a href="https://github.com/ash-forge/forge-train" target="_blank">Forge Train ↗</a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section id="architecture" class="features">
+        <div class="container">
+            <div class="section-header" style="margin-bottom:3.5rem;">
+                <span class="section-eyebrow">Under the Hood · Production Infrastructure</span>
+                <h2>Built for Real Hardware &amp; Zero-Trust Grids</h2>
+            </div>
+
+            <div class="feature-row">
+                <div class="feature-content">
+                    <span class="feature-badge" style="background:rgba(6,182,212,0.12);color:var(--secondary-light);border:1px solid rgba(6,182,212,0.3);">Compute Grid v2</span>
+                    <h3>Multiplexed Zero-Drop P2P Clustering</h3>
+                    <p>Pool GPUs and workstations across your LAN or encrypted Mesh VPN with zero cloud orchestration. Join or detach worker nodes live without restarting Haven.</p>
+                    <ul class="feature-list">
+                        <li><code>Channel&lt;GridStreamEvent&gt;</code> multiplexed zero-drop token streaming</li>
+                        <li>8 MB multi-frame WebSocket reassembly, remote cancel &amp; RTT ping/pong</li>
+                        <li>GPU, VRAM, and model-aware routing via <code>grid:&lt;workerId&gt;/&lt;model&gt;</code></li>
+                    </ul>
+                </div>
+                <div class="feature-visual">
+                    <div class="terminal">
+                        <div class="terminal-header"><div class="terminal-dots"><div class="dot dot-red"></div><div class="dot dot-yellow"></div><div class="dot dot-green"></div><div class="terminal-title">haven-server-cs --worker (Compute Grid v2)</div></div></div>
+                        <div class="terminal-body">
+                            <div class="terminal-line"><span class="terminal-prompt">node$</span><span class="terminal-cmd">haven-server-cs --worker --master http://haven-node.mesh:18799</span></div>
+                            <div class="terminal-output">[grid-worker] Mesh route resolved via NetBird (wt0 · RTT 4.2ms)
+[grid-worker] <span class="t-green">AUTHORIZED</span> as 'Worker-Office' (hot-join active)
+[grid-worker] Hardware: <span class="t-amber">NVIDIA RTX 4090 (24 GB VRAM)</span>
+[grid-stream] <span class="t-cyan">200 tok/s</span> multiplexed channel · 0 dropped frames</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="feature-row reverse">
+                <div class="feature-content">
+                    <span class="feature-badge" style="background:rgba(245,158,11,0.12);color:var(--accent-light);border:1px solid rgba(245,158,11,0.3);">Zero-Trust Mesh Networking</span>
+                    <h3>Multi-Provider Mesh VPN &amp; Exposure Advisor</h3>
+                    <p>Haven scans NetBird, Tailscale, ZeroTier, and WireGuard in parallel, discovers Haven peers automatically, and guards against accidental public port exposure.</p>
+                    <ul class="feature-list">
+                        <li>Simultaneous detection for NetBird, Tailscale, ZeroTier &amp; WireGuard</li>
+                        <li>Parallel peer scanner probes <code>:18799</code>, <code>:11436</code> &amp; <code>:1235</code></li>
+                        <li>Dual <code>Mesh IP + 127.0.0.1</code> Kestrel binding + 1-click Lock to Mesh</li>
+                    </ul>
+                </div>
+                <div class="feature-visual">
+                    <div class="terminal">
+                        <div class="terminal-header"><div class="terminal-dots"><div class="dot dot-red"></div><div class="dot dot-yellow"></div><div class="dot dot-green"></div><div class="terminal-title">GET /api/admin/network/mesh</div></div></div>
+                        <div class="terminal-body"><div class="terminal-output">{
+  "primary_provider": <span class="t-cyan">"netbird"</span>,
+  "mesh_ip": <span class="t-green">"100.64.0.10"</span>,
+  "mesh_only_locked": <span class="t-green">true</span>,
+  "public_exposure": <span class="t-green">"protected"</span>,
+  "peers_online": 6
+}</div></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="feature-row">
+                <div class="feature-content">
+                    <span class="feature-badge" style="background:rgba(16,185,129,0.12);color:var(--emerald-light);border:1px solid rgba(16,185,129,0.3);">Omnichannel &amp; Hardened Ops</span>
+                    <h3>Unified OpenAI Gateway, Voice, RAG &amp; SHA-256 OTA</h3>
+                    <p>Talk to your sovereign AI across Web, Android, Discord, Telegram, and WhatsApp — backed by hybrid retrieval, WAL-safe hot backups, and cryptographically verified updates.</p>
+                    <ul class="feature-list">
+                        <li>Dual-Mode WhatsApp: Meta Cloud API or bundled Baileys QR Bridge</li>
+                        <li>Local Whisper STT &amp; Neural Voice exposed on OpenAI <code>/v1/audio/*</code></li>
+                        <li>Mandatory SHA-256 OTA verification, Zip-Slip guard &amp; <code>.old</code> rollback</li>
+                    </ul>
+                </div>
+                <div class="feature-visual">
+                    <div class="terminal">
+                        <div class="terminal-header"><div class="terminal-dots"><div class="dot dot-red"></div><div class="dot dot-yellow"></div><div class="dot dot-green"></div><div class="terminal-title">Unified OpenAI Gateway · /v1/*</div></div></div>
+                        <div class="terminal-body"><div class="terminal-output"><span class="t-cyan">POST</span> /v1/chat/completions      <span class="t-green">→ haven-cpp / grid / agy / Ollama</span>
+<span class="t-cyan">POST</span> /v1/images/generations    <span class="t-green">→ haven-diffusion (SDXL/FLUX/LoRA)</span>
+<span class="t-cyan">POST</span> /v1/embeddings            <span class="t-green">→ Hybrid Vector + BM25 RAG</span>
+<span class="t-cyan">POST</span> /v1/audio/speech          <span class="t-green">→ Local Haven Neural Voice</span>
+<span class="t-amber">OTA</span>  SHA256SUMS verified       <span class="t-green">→ Atomic swap + .old rollback</span></div></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <a href="/" class="footer-logo">Ash Forge</a>
+            <div class="social-links">
+                <a href="/">Home</a>
+                <a href="/guides/">Guides</a>
+                <a href="/ecosystem/">Haven Runtime</a>
+                <a href="https://haven.barrersoftware.com" target="_blank">Haven Portal</a>
+                <a href="https://grey-liquid.com" target="_blank">Grey Liquid Labs</a>
+                <a href="https://discord.gg/DCYC2fFQQ6" target="_blank">Discord</a>
+            </div>
+            <p class="copyright">&copy; 2026 Ash Forge &middot; Barrer Software. Open-source under AGPLv3 / MIT with Commercial &amp; OEM licensing.</p>
+        </div>
+    </footer>
+
+    <script src="/assets/site.js" defer></script>
+    <script src="/assets/release-sync.js" defer></script>
+</body>
+</html>

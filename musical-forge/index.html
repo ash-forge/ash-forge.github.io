@@ -1,92 +1,144 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Musical Forge — Sovereign Music, Stems &amp; Human Biomechanics Studio</title>
-  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-  <style>
-    :root {
-      --bg: #080a10; --panel: #101420; --border: #252e46;
-      --text: #f1f5f9; --muted: #94a3b8; --accent: #ec4899; --accent2: #8b5cf6; --ok: #34d399;
-    }
-    * { box-sizing: border-box; }
-    body { margin: 0; font-family: Inter, system-ui, -apple-system, sans-serif; background: radial-gradient(circle at top right, #1e1233 0%, var(--bg) 48%); color: var(--text); line-height: 1.65; }
-    header { border-bottom: 1px solid var(--border); background: rgba(16,20,32,0.88); backdrop-filter: blur(12px); padding: 16px 24px; }
-    .nav { max-width: 920px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; }
-    .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; color: #fff; font-weight: 800; font-size: 16px; }
-    .logo { width: 32px; height: 32px; border-radius: 8px; background: linear-gradient(135deg, var(--accent), var(--accent2)); display: flex; align-items: center; justify-content: center; font-size: 17px; }
-    .links { display: flex; gap: 16px; font-size: 13px; flex-wrap: wrap; }
-    .links a { color: var(--muted); text-decoration: none; }
-    .links a:hover { color: #fff; }
-    main { max-width: 920px; margin: 0 auto; padding: 44px 24px 64px; }
-    .hero { text-align: center; margin-bottom: 32px; }
-    h1 { margin: 0 0 12px; font-size: 36px; letter-spacing: -0.03em; }
-    .lead { max-width: 680px; margin: 0 auto 24px; color: var(--muted); font-size: 16px; }
-    .btns { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
-    .btn { display: inline-block; padding: 11px 20px; border-radius: 10px; font-weight: 700; font-size: 14px; text-decoration: none; color: #fff; background: linear-gradient(135deg, var(--accent), var(--accent2)); }
-    .btn-outline { background: transparent; border: 1px solid var(--border); color: var(--text); }
-    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 16px; margin-top: 28px; }
-    .card { background: var(--panel); border: 1px solid var(--border); border-radius: 14px; padding: 20px; }
-    .card h2 { margin: 0 0 8px; font-size: 16px; }
-    .card p { margin: 0; font-size: 13.5px; color: var(--muted); }
-    footer { max-width: 920px; margin: 36px auto 0; padding: 18px 24px 42px; border-top: 1px solid var(--border); text-align: center; color: var(--muted); font-size: 13px; }
-    footer a { color: #f472b6; text-decoration: none; margin: 0 8px; }
-  </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Musical Forge — From-Scratch 48 kHz Music, Stems &amp; Human Biomechanics Studio | Ash Forge</title>
+    <meta name="description" content="Zero-NuGet .NET 10 sovereign studio for 48 kHz stereo music models, stems, physical 2-hand/2-foot drum biomechanics, and GGUF v3 / SafeTensors packaging. Features zero-ffmpeg Windows Media Foundation MP3/M4A decoding, beat-locked song slicing, 1-click HPSS stem curation, and a Fast Griffin-Lim 48 kHz Stereo Mel Vocoder (-13.2 dB round-trip, -140 dB seamless loop).">
+    <meta name="theme-color" content="#EC4899">
+    <link rel="canonical" href="https://ash-forge.com/musical-forge/">
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Ash Forge">
+    <meta property="og:url" content="https://ash-forge.com/musical-forge/">
+    <meta property="og:title" content="🎵 Musical Forge — From-Scratch 48 kHz Music, Stems &amp; Human Biomechanics Studio">
+    <meta property="og:description" content="Zero-NuGet .NET 10 sovereign studio for 48 kHz stereo music models, stems, physical 2-hand/2-foot drum biomechanics, and GGUF v3 / SafeTensors packaging. Features zero-ffmpeg Windows Media Foundation MP3/M4A decoding, beat-locked song slicing, 1-click HPSS stem curation, and a Fast Griffin-Lim 48 kHz Stereo Mel Vocoder (-13.2 dB round-trip, -140 dB seamless loop).">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/assets/site.css">
 </head>
 <body>
-  <header>
-    <nav class="nav">
-      <a class="brand" href="/musical-forge/">
-        <span class="logo">🎵</span>
-        <span>Musical Forge · Ash Forge</span>
-      </a>
-      <div class="links">
-        <a href="/musical-forge/" style="color:#fff;font-weight:600;">Overview</a>
-        <a href="/musical-forge/privacy/">Privacy Policy</a>
-        <a href="/musical-forge/terms/">Terms of Service</a>
-        <a href="https://github.com/ash-forge/musical-forge" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
-        <a href="/">Ash Forge Home</a>
-      </div>
-    </nav>
-  </header>
+    <div class="grid-bg"></div>
+    <div class="glow-orb" style="top:-8%;right:-10%;background:radial-gradient(circle,#EC489922,transparent 70%);"></div>
 
-  <main>
-    <section class="hero">
-      <h1>🎵 Musical Forge <span style="font-size:18px;color:#f472b6;font-weight:600;">v0.3.0</span></h1>
-      <p class="lead">
-        Zero-NuGet .NET 10 sovereign studio for 48 kHz stereo music models, native zero-ffmpeg MP3/M4A ingest, HPSS stem curation, Fast Griffin-Lim stereo Mel vocoder audition, physical 2-hand/2-foot drum biomechanics, and GGUF v3 / SafeTensors packaging — built 100% local-first under the Ash Forge ecosystem.
-      </p>
-      <div class="btns">
-        <a class="btn" href="https://github.com/ash-forge/musical-forge/releases/latest" target="_blank" rel="noopener noreferrer">⬇ Download v0.3.0 ↗</a>
-        <a class="btn btn-outline" href="https://github.com/ash-forge/musical-forge" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
-        <a class="btn btn-outline" href="/musical-forge/privacy/">Privacy Policy</a>
-        <a class="btn btn-outline" href="/musical-forge/terms/">Terms of Service</a>
-      </div>
+    <header>
+        <div class="container">
+            <nav>
+                <a href="/" class="logo">
+                    <img src="/favicon.svg" alt="" class="logo-mark" width="30" height="30">
+                    Ash Forge <span>/ Musical Forge</span>
+                </a>
+                <div class="nav-links" id="nav-links">
+                    <a href="/#studios">All 10 Studios</a>
+                    <a href="/guides/">Builder Guides</a>
+                    <a href="/ecosystem/">Haven Runtime</a>
+                    <a href="https://grey-liquid.com/foundry.html#musical-forge" target="_blank">Tech Specs ↗</a>
+                    <a href="https://github.com/ash-forge/musical-forge" class="btn-nav" target="_blank">GitHub ↗</a>
+                </div>
+                <button class="menu-toggle" id="menu-toggle" aria-label="Toggle Menu">☰</button>
+            </nav>
+        </div>
+    </header>
+
+    <section class="page-hero">
+        <div class="container">
+            <a href="https://github.com/ash-forge/musical-forge/releases/latest" target="_blank" data-gh-link="ash-forge/musical-forge" data-gh-asset="release" class="hero-tag" style="border-color:#EC489966;">
+                <span class="pulse-dot" style="background:#EC4899;box-shadow:0 0 10px #EC4899;"></span>
+                <span data-gh-version="ash-forge/musical-forge" data-gh-template="Musical Forge {ver} · Zero-NuGet .NET 10 · Port 18950 ↗">Musical Forge v0.3.0 · Zero-NuGet .NET 10 · Port 18950 ↗</span>
+            </a>
+            <h1>🎵 Musical Forge</h1>
+            <p style="font-size:1.2rem;font-weight:700;color:#EC4899;margin-bottom:0.8rem;">From-Scratch 48 kHz Music, Stems &amp; Human Biomechanics Studio</p>
+            <p class="hero-desc">Zero-NuGet .NET 10 sovereign studio for 48 kHz stereo music models, stems, physical 2-hand/2-foot drum biomechanics, and GGUF v3 / SafeTensors packaging. Features zero-ffmpeg Windows Media Foundation MP3/M4A decoding, beat-locked song slicing, 1-click HPSS stem curation, and a Fast Griffin-Lim 48 kHz Stereo Mel Vocoder (-13.2 dB round-trip, -140 dB seamless loop).</p>
+            <div class="cta-group">
+                <a href="https://github.com/ash-forge/musical-forge/releases/latest" target="_blank" data-gh-link="ash-forge/musical-forge" data-gh-asset="win-zip" data-gh-template="⬇ Download Windows ({ver}{size})" class="btn btn-glow">⬇ Download Windows (v0.3.0)</a>
+                <a href="https://github.com/ash-forge/musical-forge/releases/latest" target="_blank" data-gh-link="ash-forge/musical-forge" data-gh-asset="linux-zip" data-gh-template="🐧 Linux x64 ({ver}{size})" class="btn btn-outline">🐧 Linux x64 (v0.3.0)</a>
+                <a href="https://github.com/ash-forge/musical-forge" target="_blank" class="btn btn-outline">GitHub Repo ↗</a>
+                <a href="/musical-forge/privacy/" class="btn btn-outline">Privacy Policy</a><a href="/musical-forge/terms/" class="btn btn-outline">Terms of Service</a>
+            </div>
+            <div class="metrics-strip" style="margin-top:2rem;">
+                <div class="metric-box"><div class="metric-val" style="font-size:1.25rem;">48 kHz FGLA Vocoder</div><div class="metric-lbl">Musical Forge</div></div>
+<div class="metric-box"><div class="metric-val" style="font-size:1.25rem;">-13.2 dB Round-Trip</div><div class="metric-lbl">Musical Forge</div></div>
+<div class="metric-box"><div class="metric-val" style="font-size:1.25rem;">2-Hand/2-Foot Biomech</div><div class="metric-lbl">Musical Forge</div></div>
+<div class="metric-box"><div class="metric-val" style="font-size:1.25rem;">Port :18950</div><div class="metric-lbl">Musical Forge</div></div>
+            </div>
+        </div>
     </section>
 
-    <div class="grid">
-      <div class="card">
-        <h2>🥁 Human Biomechanics Engine</h2>
-        <p>Evaluates real 2-hand / 2-foot anatomical playability, micro-timing groove pocket, and ghost-note dynamics so local music models play like real humans.</p>
-      </div>
-      <div class="card">
-        <h2>🎚️ WinMF MP3/M4A + FGLA 48 kHz Vocoder</h2>
-        <p>Native zero-ffmpeg Windows Media Foundation decoding (.mp3/.m4a/.flac), FFT spectral hygiene, beat-locked song auto-slicing, HPSS stem curation, and Fast Griffin-Lim 48 kHz Stereo Mel Vocoder (-13.2 dB round-trip, seamless loops).</p>
-      </div>
-      <div class="card">
-        <h2>🛡️ Zero-Download Study Mode</h2>
-        <p>Optional signed-in YouTube IFrame Player reference mode with zero media ripping, zero audio extraction, and 100% creator views &amp; monetization preserved.</p>
-      </div>
-    </div>
-  </main>
+    <section class="ecosystem" style="padding-top:1.5rem;">
+        <div class="container">
+            <div class="section-header" style="margin-bottom:2rem;">
+                <span class="section-eyebrow">Core Engineering Capabilities</span>
+                <h2>What Musical Forge Delivers Locally</h2>
+            </div>
+            <div class="grid-3" style="margin-bottom:3.5rem;">
+                <article class="card"><div><h3>🥁 Human Biomechanics Engine</h3><p style="margin-bottom:0;">Evaluates real 2-hand / 2-foot anatomical playability, micro-timing groove pocket, and ghost-note dynamics so generated music plays like real humans.</p></div></article>
+<article class="card"><div><h3>🎚️ Zero-ffmpeg WinMF MP3/M4A + FGLA Vocoder</h3><p style="margin-bottom:0;">Native Windows Media Foundation decoding (.mp3/.m4a/.flac), FFT spectral hygiene, beat-locked song auto-slicing, HPSS stem isolation &amp; Fast Griffin-Lim 48 kHz Stereo Mel Vocoder.</p></div></article>
+<article class="card"><div><h3>🛡️ Zero-Download YouTube Study Mode</h3><p style="margin-bottom:0;">Optional signed-in YouTube IFrame Player reference mode with zero media ripping, zero audio extraction, and 100% creator views &amp; monetization preserved.</p></div></article>
+            </div>
 
-  <footer>
-    <a href="/musical-forge/privacy/">Privacy Policy</a> &middot;
-    <a href="/musical-forge/terms/">Terms of Service</a> &middot;
-    <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">YouTube Terms of Service</a> &middot;
-    <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a>
-    <div style="margin-top:8px;">&copy; 2026 Ash Forge &middot; Barrer Software</div>
-  </footer>
+            <div class="playbook-grid">
+                <div>
+                    <span class="section-eyebrow">Workflow</span>
+                    <h2 style="font-size:1.65rem;font-weight:800;margin-bottom:1.1rem;">How It Works</h2>
+                    <ol class="step-list">
+                        <li class="step-row"><div class="step-num">1</div><div><p style="color:var(--text-primary);font-size:0.94rem;">Import .wav, .mp3, .m4a, or .flac tracks natively via zero-ffmpeg Windows Media Foundation + FFT spectral hygiene.</p></div></li>
+<li class="step-row"><div class="step-num">2</div><div><p style="color:var(--text-primary);font-size:0.94rem;">Auto-slice full songs on beat-locked downbeats, optionally run 1-click HPSS stem isolation, and pack POSIX .tar shards.</p></div></li>
+<li class="step-row"><div class="step-num">3</div><div><p style="color:var(--text-primary);font-size:0.94rem;">Train SIMD Rectified Flow DiT locally or emit CUDA/Cloud TPU kernels enforcing 2-hand/2-foot biomechanics.</p></div></li>
+<li class="step-row"><div class="step-num">4</div><div><p style="color:var(--text-primary);font-size:0.94rem;">Audition via HybridFlow / NeuralVocoder / BiomechSynth with click-free loop checks and export HavenMusicBundle &amp; GGUF v3.</p></div></li>
+                    </ol>
+                </div>
+                <div>
+                    <span class="section-eyebrow">Quick Launch &amp; CLI</span>
+                    <h2 style="font-size:1.65rem;font-weight:800;margin-bottom:1.1rem;">Run Desktop, Web, or Headless</h2>
+                    <div class="terminal">
+                        <div class="terminal-header">
+                            <div class="terminal-dots"><div class="dot dot-red"></div><div class="dot dot-yellow"></div><div class="dot dot-green"></div><div class="terminal-title">musical-forge · Port 18950 · AGPLv3 / Commercial</div></div>
+                            <button class="copy-btn" data-copy="code-studio">Copy</button>
+                        </div>
+                        <div class="terminal-body"><pre id="code-studio" class="terminal-output"># Launch Musical Forge Desktop Studio or Web Workbench (:18950)
+MusicalForge.exe
+musical-forge serve --host 127.0.0.1 --port 18950</pre></div>
+                    </div>
+                </div>
+            </div>
+
+            <div style="margin-top:3.5rem;padding-top:2rem;border-top:1px solid var(--border);">
+                <span class="section-eyebrow">Explore All 10 Ash Forge Studios</span>
+                <div class="studio-strip">
+                    <a href="/data-forge/" class="studio-chip">🗄️ Data Forge</a>
+<a href="/mind-forge/" class="studio-chip">🧠 Mind Forge</a>
+<a href="/diffusion-forge/" class="studio-chip">🔥 Diffusion Forge</a>
+<a href="/lora-forge/" class="studio-chip">🧪 LoRA Forge</a>
+<a href="/vocal-forge/" class="studio-chip">🎙️ Vocal Forge</a>
+<a href="/musical-forge/" class="studio-chip current">🎵 Musical Forge</a>
+<a href="/video-forge/" class="studio-chip">🎬 Video Forge</a>
+<a href="/mesh-forge/" class="studio-chip">🧊 Mesh Forge</a>
+<a href="/avatar-forge/" class="studio-chip">🧍 Avatar Forge</a>
+<a href="/arena-forge/" class="studio-chip">⚔️ Arena Forge</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <a href="/" class="footer-logo">Ash Forge</a>
+            <div class="social-links">
+                <a href="/">Home</a>
+                <a href="/guides/">Builder Guides</a>
+                <a href="/ecosystem/">Haven Runtime</a>
+                <a href="https://github.com/ash-forge/musical-forge" target="_blank">Musical Forge GitHub ↗</a>
+                <a href="https://grey-liquid.com/foundry.html" target="_blank">Grey Liquid Specs ↗</a>
+                <a href="https://discord.gg/DCYC2fFQQ6" target="_blank">Discord</a>
+            </div>
+            <div style="margin-top:0.75rem;font-size:0.84rem;"><a href="/musical-forge/privacy/" style="color:#f472b6;text-decoration:none;margin:0 8px;">Privacy Policy</a> · <a href="/musical-forge/terms/" style="color:#f472b6;text-decoration:none;margin:0 8px;">Terms of Service</a> · <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer" style="color:var(--text-secondary);text-decoration:none;margin:0 8px;">YouTube Terms of Service</a> · <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer" style="color:var(--text-secondary);text-decoration:none;margin:0 8px;">Google Privacy Policy</a></div>
+            <p class="copyright" style="margin-top:0.8rem;">&copy; 2026 Ash Forge &middot; Barrer Software. Licensed under AGPLv3 / Commercial.</p>
+        </div>
+    </footer>
+
+    <script src="/assets/site.js" defer></script>
+    <script src="/assets/release-sync.js" defer></script>
 </body>
 </html>

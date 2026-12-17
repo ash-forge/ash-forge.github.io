@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LoRA Forge — Universal Image &amp; Video LoRA Studio | Ash Forge</title>
+    <meta name="description" content="Zero-bloat .NET 10 dataset preparation, perceptual deduplication, WD14 ONNX &amp; Vision LLM captioning, and universal image &amp; video LoRA training (SD 1.5, SDXL, Pony, FLUX.1, Wan 2.1/2.2, LTX-2) across CPU, CUDA, and Cloud TPU — with desktop WPF and headless Web UI.">
+    <meta name="theme-color" content="#A78BFA">
+    <link rel="canonical" href="https://ash-forge.com/lora-forge/">
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Ash Forge">
+    <meta property="og:url" content="https://ash-forge.com/lora-forge/">
+    <meta property="og:title" content="🧪 LoRA Forge — Universal Image &amp; Video LoRA Studio">
+    <meta property="og:description" content="Zero-bloat .NET 10 dataset preparation, perceptual deduplication, WD14 ONNX &amp; Vision LLM captioning, and universal image &amp; video LoRA training (SD 1.5, SDXL, Pony, FLUX.1, Wan 2.1/2.2, LTX-2) across CPU, CUDA, and Cloud TPU — with desktop WPF and headless Web UI.">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/assets/site.css">
+</head>
+<body>
+    <div class="grid-bg"></div>
+    <div class="glow-orb" style="top:-8%;right:-10%;background:radial-gradient(circle,#A78BFA22,transparent 70%);"></div>
+
+    <header>
+        <div class="container">
+            <nav>
+                <a href="/" class="logo">
+                    <img src="/favicon.svg" alt="" class="logo-mark" width="30" height="30">
+                    Ash Forge <span>/ LoRA Forge</span>
+                </a>
+                <div class="nav-links" id="nav-links">
+                    <a href="/#studios">All 10 Studios</a>
+                    <a href="/guides/">Builder Guides</a>
+                    <a href="/ecosystem/">Haven Runtime</a>
+                    <a href="https://grey-liquid.com/foundry.html#lora-forge" target="_blank">Tech Specs ↗</a>
+                    <a href="https://github.com/ash-forge/lora-forge" class="btn-nav" target="_blank">GitHub ↗</a>
+                </div>
+                <button class="menu-toggle" id="menu-toggle" aria-label="Toggle Menu">☰</button>
+            </nav>
+        </div>
+    </header>
+
+    <section class="page-hero">
+        <div class="container">
+            <a href="https://github.com/ash-forge/lora-forge/releases/latest" target="_blank" data-gh-link="ash-forge/lora-forge" data-gh-asset="release" class="hero-tag" style="border-color:#A78BFA66;">
+                <span class="pulse-dot" style="background:#A78BFA;box-shadow:0 0 10px #A78BFA;"></span>
+                <span data-gh-version="ash-forge/lora-forge" data-gh-template="LoRA Forge {ver} · Zero-NuGet .NET 10 · Port 7865 ↗">LoRA Forge v0.4.4 · Zero-NuGet .NET 10 · Port 7865 ↗</span>
+            </a>
+            <h1>🧪 LoRA Forge</h1>
+            <p style="font-size:1.2rem;font-weight:700;color:#A78BFA;margin-bottom:0.8rem;">Universal Image &amp; Video LoRA Studio</p>
+            <p class="hero-desc">Zero-bloat .NET 10 dataset preparation, perceptual deduplication, WD14 ONNX &amp; Vision LLM captioning, and universal image &amp; video LoRA training (SD 1.5, SDXL, Pony, FLUX.1, Wan 2.1/2.2, LTX-2) across CPU, CUDA, and Cloud TPU — with desktop WPF and headless Web UI.</p>
+            <div class="cta-group">
+                <a href="https://github.com/ash-forge/lora-forge/releases/latest" target="_blank" data-gh-link="ash-forge/lora-forge" data-gh-asset="setup-exe" data-gh-template="⬇ Download Windows ({ver}{size})" class="btn btn-glow">⬇ Download Windows (v0.4.4)</a>
+                <a href="https://github.com/ash-forge/lora-forge/releases/latest" target="_blank" data-gh-link="ash-forge/lora-forge" data-gh-asset="linux-tar" data-gh-template="🐧 Linux x64 ({ver}{size})" class="btn btn-outline">🐧 Linux x64 (v0.4.4)</a>
+                <a href="https://github.com/ash-forge/lora-forge" target="_blank" class="btn btn-outline">GitHub Repo ↗</a>
+                
+            </div>
+            <div class="metrics-strip" style="margin-top:2rem;">
+                <div class="metric-box"><div class="metric-val" style="font-size:1.25rem;">SDXL · FLUX · Wan</div><div class="metric-lbl">LoRA Forge</div></div>
+<div class="metric-box"><div class="metric-val" style="font-size:1.25rem;">Kohya .safetensors</div><div class="metric-lbl">LoRA Forge</div></div>
+<div class="metric-box"><div class="metric-val" style="font-size:1.25rem;">WD14 + Vision Caption</div><div class="metric-lbl">LoRA Forge</div></div>
+<div class="metric-box"><div class="metric-val" style="font-size:1.25rem;">Port :7865</div><div class="metric-lbl">LoRA Forge</div></div>
+            </div>
+        </div>
+    </section>
+
+    <section class="ecosystem" style="padding-top:1.5rem;">
+        <div class="container">
+            <div class="section-header" style="margin-bottom:2rem;">
+                <span class="section-eyebrow">Core Engineering Capabilities</span>
+                <h2>What LoRA Forge Delivers Locally</h2>
+            </div>
+            <div class="grid-3" style="margin-bottom:3.5rem;">
+                <article class="card"><div><h3>🧹 Perceptual Dedup &amp; Auto-Captioning</h3><p style="margin-bottom:0;">Automatically strips near-identical bursts and generates rich WD14 ONNX or Vision LLM captions with your trigger word.</p></div></article>
+<article class="card"><div><h3>🎬 Universal Image &amp; Video Adapters</h3><p style="margin-bottom:0;">Targets SD 1.5, SDXL, Pony, FLUX.1, Wan 2.1/2.2, and LTX-2 with safe Rank-16 Cosine LR starter presets.</p></div></article>
+<article class="card"><div><h3>🚀 Local CUDA GPU + 1-Click Cloud TPU</h3><p style="margin-bottom:0;">Run locally on Windows/Linux GPUs or emit clean Cloud TPU / GPU training packs with Kohya-compatible .safetensors output.</p></div></article>
+            </div>
+
+            <div class="playbook-grid">
+                <div>
+                    <span class="section-eyebrow">Workflow</span>
+                    <h2 style="font-size:1.65rem;font-weight:800;margin-bottom:1.1rem;">How It Works</h2>
+                    <ol class="step-list">
+                        <li class="step-row"><div class="step-num">1</div><div><p style="color:var(--text-primary);font-size:0.94rem;">Drop 15–40 crisp varied images (or 10–25 video clips) into your workspace and run perceptual deduplication.</p></div></li>
+<li class="step-row"><div class="step-num">2</div><div><p style="color:var(--text-primary);font-size:0.94rem;">Generate WD14 / Vision captions and configure your unique trigger word.</p></div></li>
+<li class="step-row"><div class="step-num">3</div><div><p style="color:var(--text-primary);font-size:0.94rem;">Train with Safe Rank-16 Cosine LR presets across local CUDA GPU or Cloud TPU.</p></div></li>
+<li class="step-row"><div class="step-num">4</div><div><p style="color:var(--text-primary);font-size:0.94rem;">Load your compact 20–150 MB Kohya .safetensors LoRA in Haven Diffusion, ComfyUI, or Forge.</p></div></li>
+                    </ol>
+                </div>
+                <div>
+                    <span class="section-eyebrow">Quick Launch &amp; CLI</span>
+                    <h2 style="font-size:1.65rem;font-weight:800;margin-bottom:1.1rem;">Run Desktop, Web, or Headless</h2>
+                    <div class="terminal">
+                        <div class="terminal-header">
+                            <div class="terminal-dots"><div class="dot dot-red"></div><div class="dot dot-yellow"></div><div class="dot dot-green"></div><div class="terminal-title">lora-forge · Port 7865 · AGPLv3 / Commercial</div></div>
+                            <button class="copy-btn" data-copy="code-studio">Copy</button>
+                        </div>
+                        <div class="terminal-body"><pre id="code-studio" class="terminal-output"># Launch LoRA Forge Desktop Studio or Web Workbench (:7865)
+LoraForge.exe
+lora-forge serve --host 127.0.0.1 --port 7865</pre></div>
+                    </div>
+                </div>
+            </div>
+
+            <div style="margin-top:3.5rem;padding-top:2rem;border-top:1px solid var(--border);">
+                <span class="section-eyebrow">Explore All 10 Ash Forge Studios</span>
+                <div class="studio-strip">
+                    <a href="/data-forge/" class="studio-chip">🗄️ Data Forge</a>
+<a href="/mind-forge/" class="studio-chip">🧠 Mind Forge</a>
+<a href="/diffusion-forge/" class="studio-chip">🔥 Diffusion Forge</a>
+<a href="/lora-forge/" class="studio-chip current">🧪 LoRA Forge</a>
+<a href="/vocal-forge/" class="studio-chip">🎙️ Vocal Forge</a>
+<a href="/musical-forge/" class="studio-chip">🎵 Musical Forge</a>
+<a href="/video-forge/" class="studio-chip">🎬 Video Forge</a>
+<a href="/mesh-forge/" class="studio-chip">🧊 Mesh Forge</a>
+<a href="/avatar-forge/" class="studio-chip">🧍 Avatar Forge</a>
+<a href="/arena-forge/" class="studio-chip">⚔️ Arena Forge</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <a href="/" class="footer-logo">Ash Forge</a>
+            <div class="social-links">
+                <a href="/">Home</a>
+                <a href="/guides/">Builder Guides</a>
+                <a href="/ecosystem/">Haven Runtime</a>
+                <a href="https://github.com/ash-forge/lora-forge" target="_blank">LoRA Forge GitHub ↗</a>
+                <a href="https://grey-liquid.com/foundry.html" target="_blank">Grey Liquid Specs ↗</a>
+                <a href="https://discord.gg/DCYC2fFQQ6" target="_blank">Discord</a>
+            </div>
+            
+            <p class="copyright" style="margin-top:0.8rem;">&copy; 2026 Ash Forge &middot; Barrer Software. Licensed under AGPLv3 / Commercial.</p>
+        </div>
+    </footer>
+
+    <script src="/assets/site.js" defer></script>
+    <script src="/assets/release-sync.js" defer></script>
+</body>
+</html>

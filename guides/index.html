@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>First-Time Model Builder Guides — Ash Forge</title>
+    <meta name="description" content="Zero-experience-required playbooks, exact dataset recipes, beginner trap guardrails, and Models &amp; Weights 101 for building sovereign AI models in Ash Forge.">
+    <link rel="canonical" href="https://ash-forge.com/guides/">
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="First-Time Model Builder Guides — Ash Forge">
+    <meta property="og:description" content="Step-by-step data recipes, safe starter presets, and Models &amp; Weights 101 for sovereign local AI creation.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/assets/site.css">
+</head>
+<body>
+    <div class="grid-bg"></div>
+    <div class="glow-orb" style="top:-8%;left:-12%;"></div>
+
+    <header>
+        <div class="container">
+            <nav>
+                <a href="/" class="logo">
+                    <img src="/favicon.svg" alt="" class="logo-mark" width="30" height="30">
+                    Ash Forge <span>/ Builder Guides</span>
+                </a>
+                <div class="nav-links" id="nav-links">
+                    <a href="/#studios">10 Studios</a>
+                    <a href="/guides/" class="active">Builder Guides</a>
+                    <a href="/ecosystem/">Haven Runtime</a>
+                    <a href="/#install">Quick Install</a>
+                    <a href="https://grey-liquid.com/foundry.html" target="_blank">Specs ↗</a>
+                    <a href="https://github.com/ash-forge" class="btn-nav" target="_blank">GitHub ↗</a>
+                </div>
+                <button class="menu-toggle" id="menu-toggle" aria-label="Toggle Menu">☰</button>
+            </nav>
+        </div>
+    </header>
+
+    <section class="page-hero">
+        <div class="container">
+            <span class="section-eyebrow">Start Here · Zero Experience Required</span>
+            <h1>Build Your First <span class="gradient-text">Sovereign Model</span></h1>
+            <p class="hero-desc">You do not need to guess hyperparameters or wrestle with broken Python scripts. Pick what you want to create below to see the exact data recipe, 5 step-by-step milestones, and the beginner traps Ash Forge automatically guards against.</p>
+        </div>
+    </section>
+
+    <section class="builder-section" style="padding-top:2rem;">
+        <div class="container">
+            <div class="goal-picker" id="af-goal-picker" role="tablist" aria-label="Choose what model to build first"></div>
+
+            <div class="playbook-shell" id="af-playbook-shell">
+                <div class="playbook-top" id="af-playbook-top"></div>
+                <div class="playbook-grid">
+                    <div id="af-playbook-left"></div>
+                    <div id="af-playbook-right"></div>
+                </div>
+                <div class="traps-grid" id="af-playbook-traps"></div>
+                <div style="margin-top:1.35rem;padding-top:1.15rem;border-top:1px solid rgba(255,255,255,0.08);display:flex;justify-content:space-between;align-items:center;gap:0.85rem;flex-wrap:wrap;">
+                    <div style="font-size:0.88rem;color:var(--secondary-light);" id="af-playbook-where"></div>
+                    <div style="display:flex;gap:0.65rem;flex-wrap:wrap;">
+                        <a href="https://github.com/ash-forge/ash-forge/releases/latest" data-gh-link="ash-forge/ash-forge" data-gh-asset="setup-exe" data-gh-template="⬇ Open Guided Hub ({ver})" class="btn btn-glow" style="padding:0.62rem 1.15rem;font-size:0.88rem;">⬇ Open Guided Hub (v1.2.0)</a>
+                        <a href="https://github.com/ash-forge/ash-forge/blob/main/guides.json" target="_blank" class="btn btn-outline" style="padding:0.62rem 1.1rem;font-size:0.88rem;">🔍 Inspect guides.json ↗</a>
+                    </div>
+                </div>
+            </div>
+
+            <div style="margin-bottom:1rem;">
+                <span class="section-eyebrow" style="margin-bottom:0.2rem;">Models &amp; Weights 101 · Plain English</span>
+                <h2 style="font-size:1.55rem;font-weight:800;letter-spacing:-0.02em;">What Actually Happens When You Train a Model?</h2>
+            </div>
+            <div class="weights-101-grid">
+                <div class="w101-card">
+                    <strong>1. Weights Are Just Learned Numbers</strong>
+                    <p>A model file (<code>.safetensors</code> or <code>.gguf</code>) is simply a structured file of learned numbers. Training gently nudges those numbers until outputs match your examples. Whoever holds the file owns the model.</p>
+                </div>
+                <div class="w101-card">
+                    <strong>2. Clean Data Beats Huge Data</strong>
+                    <p>Start in <a href="/data-forge/" style="color:var(--secondary-light);">Data Forge</a> to scrub secrets, strip duplicates, and check entropy — 5–20 clean minutes or 20 crisp images beat thousands of messy files.</p>
+                </div>
+                <div class="w101-card">
+                    <strong>3. Loss &amp; Checkpoints Keep You Safe</strong>
+                    <p><strong>Loss</strong> is your model's mistake score — watch it drop smoothly. <strong>Checkpoints</strong> are saved snapshots along the way, so if you train too long you can always pick an earlier, cleaner version.</p>
+                </div>
+                <div class="w101-card">
+                    <strong>4. Certify Before You Ship</strong>
+                    <p>Run your exported weights through <a href="/arena-forge/" style="color:var(--secondary-light);">Arena Forge</a> for blind A/B Elo testing, Zero-NaN checks, and a SHA-256 stamped <strong>Haven Certified</strong> model card.</p>
+                </div>
+            </div>
+
+            <div style="margin-top:2.75rem;">
+                <span class="section-eyebrow">Jump Straight Into Any Studio</span>
+                <div class="studio-strip">
+                    <a href="/data-forge/" class="studio-chip">🗄️ Data Forge</a>
+                    <a href="/mind-forge/" class="studio-chip">🧠 Mind Forge</a>
+                    <a href="/diffusion-forge/" class="studio-chip">🔥 Diffusion Forge</a>
+                    <a href="/lora-forge/" class="studio-chip">🧪 LoRA Forge</a>
+                    <a href="/vocal-forge/" class="studio-chip">🎙️ Vocal Forge</a>
+                    <a href="/musical-forge/" class="studio-chip">🎵 Musical Forge</a>
+                    <a href="/video-forge/" class="studio-chip">🎬 Video Forge</a>
+                    <a href="/mesh-forge/" class="studio-chip">🧊 Mesh Forge</a>
+                    <a href="/avatar-forge/" class="studio-chip">🧍 Avatar Forge</a>
+                    <a href="/arena-forge/" class="studio-chip">⚔️ Arena Forge</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <a href="/" class="footer-logo">Ash Forge</a>
+            <div class="social-links">
+                <a href="/">Home</a>
+                <a href="/guides/">Guides</a>
+                <a href="/ecosystem/">Haven Runtime</a>
+                <a href="/data-forge/">Data</a>
+                <a href="/vocal-forge/">Vocal</a>
+                <a href="/musical-forge/">Musical</a>
+                <a href="/video-forge/">Video</a>
+                <a href="/mesh-forge/">Mesh</a>
+                <a href="/avatar-forge/">Avatar</a>
+                <a href="/arena-forge/">Arena</a>
+            </div>
+            <p class="copyright">&copy; 2026 Ash Forge &middot; Barrer Software. Open-source under AGPLv3 / MIT with Commercial &amp; OEM licensing.</p>
+        </div>
+    </footer>
+
+    <script>
+    (function(){
+        const DEFAULT_TRACKS = [
+            {
+                id:'vocal-forge', studioId:'vocal-forge', icon:'🎙️', shortTitle:'First Voice Model', goalLabel:'Build My Own Voice Model',
+                difficulty:'Beginner Friendly', estimatedTime:'15–30 min · CPU or GPU',
+                outputArtifact:'HavenVoiceBundle (.safetensors) & GGUF v3 (Q8_0 / BF16)',
+                whatYouBuild:'Turn 5 to 20 minutes of your own speaking or singing into a standalone voice weights file. Your recordings never leave your PC, and the finished model runs offline forever.',
+                dataRecipe:{ headline:'5–20 minutes of clean speech or singing', formats:'.wav, .m4a, .mp3, or .flac (phone or USB mic in a quiet room)', sweetSpot:'30–120 short clips (3–12s each) with matching transcripts', avoid:'Background music, loud fan hum, mic clipping, or overlapping voices' },
+                starterPreset:{ name:'Safe First Voice (Quick Starter)', summary:'24 kHz mono · Flow-Matching Acoustic DiT · HavenNeuralVocoder · Q8_0 GGUF' },
+                steps:[
+                    { stepNumber:1, title:'Install & Open Vocal Forge', summary:'Install via Ash Forge Hub and create a workspace.', proTip:'Keep 4 GB free for audio shards and checkpoints.' },
+                    { stepNumber:2, title:'Record or Import Audio', summary:'Record live or import .wav/.m4a/.mp3/.flac; auto-normalizes to 24 kHz.', proTip:'5 minutes of crisp room audio beats 2 hours of echoey recordings.' },
+                    { stepNumber:3, title:'Profile Vocal Range & Build Shards', summary:'Map pitch floor, ceiling, and verified clip-to-text pairs automatically.', proTip:'Accurate transcripts are the #1 key to natural, non-robotic voices.' },
+                    { stepNumber:4, title:'Train Your Voice Weights', summary:'Run Quick Starter on CPU/GPU or emit a 1-click CUDA / Cloud TPU kernel.', proTip:'Save checkpoints along the way so you can audition and pick the clearest one.' },
+                    { stepNumber:5, title:'Export & Certify', summary:'Package HavenVoiceBundle & Q8_0 GGUF, then verify Zero-NaN in Arena Forge.', proTip:'Q8_0 cuts size nearly in half while keeping vocal warmth intact.' }
+                ],
+                commonMistakes:[
+                    { trap:'Echoey rooms or fan noise', whyItHurts:'Weights memorize reverb and hiss as part of your voice.', howForgePreventsIt:'Audio Lab checks clipping, loudness, and silence before training.' },
+                    { trap:'Mismatched transcripts', whyItHurts:'Alignment drifts and produces garbled cadence.', howForgePreventsIt:'Dataset Foundry validates clip duration vs text length.' },
+                    { trap:'Quitting at step 50', whyItHurts:'Early weights sound rough before the vocoder converges.', howForgePreventsIt:'Quick Demo verifies your data fast, then 1-click CUDA/TPU scales up.' }
+                ],
+                whereToRun:'Load your .gguf or HavenVoiceBundle straight into Haven Server, Haven Voice, or Sanctuary.'
+            },
+            {
+                id:'lora-forge', studioId:'lora-forge', icon:'🧪', shortTitle:'First Image / Video LoRA', goalLabel:'Teach an AI My Art Style or Character',
+                difficulty:'Beginner Friendly', estimatedTime:'20–45 min GPU · Cloud TPU ready',
+                outputArtifact:'Compact Kohya-compatible .safetensors LoRA (20–150 MB)',
+                whatYouBuild:'Train a compact LoRA patch that teaches SD 1.5, SDXL, Pony, FLUX.1, Wan 2.1/2.2, or LTX-2 your exact art style, character, or product.',
+                dataRecipe:{ headline:'15–40 crisp, varied images (or 10–25 video clips)', formats:'.png, .jpg, .webp (or .mp4 for Wan / LTX-2)', sweetSpot:'Same subject across angles, lighting, and backgrounds (512–1024px)', avoid:'Watermarks, blurry screenshots, near-duplicate bursts, or missing captions' },
+                starterPreset:{ name:'Safe First LoRA (Rank 16 · Cosine LR)', summary:'Perceptual Dedup + WD14 Captioning · Rank 16 / Alpha 16 · LR 1e-4 · .safetensors' },
+                steps:[
+                    { stepNumber:1, title:'Install & Launch LoRA Forge', summary:'Install via Ash Forge Hub and open Desktop Studio or Web UI.', proTip:'Dataset prep & WD14 captioning run great even on CPU-only PCs.' },
+                    { stepNumber:2, title:'Import & Deduplicate Images', summary:'Run perceptual deduplication to strip near-identical photos automatically.', proTip:'20 diverse, crisp images beat 200 repetitive shots.' },
+                    { stepNumber:3, title:'Auto-Caption & Set Trigger Word', summary:'Generate WD14 / Vision LLM captions and add one unique trigger word.', proTip:'Caption backgrounds and outfits so they stay flexible when prompting.' },
+                    { stepNumber:4, title:'Train With Safe Rank-16 Preset', summary:'Train on local CUDA GPU or export a 1-click Cloud TPU / GPU run.', proTip:'Save checkpoints every 2–3 epochs — epoch 6–8 is often the sweet spot.' },
+                    { stepNumber:5, title:'Drop .safetensors Into Your Generator', summary:'Test at strength 0.7–0.9 in Haven Diffusion or ComfyUI.', proTip:'If outputs look stiff, roll back one earlier checkpoint.' }
+                ],
+                commonMistakes:[
+                    { trap:'Duplicate photos in dataset', whyItHurts:'Causes baked-in overfitting to one pose.', howForgePreventsIt:'Built-in perceptual deduplication catches duplicates up front.' },
+                    { trap:'Uncaptioned backgrounds', whyItHurts:'Backgrounds get glued permanently to your trigger word.', howForgePreventsIt:'One-click WD14 ONNX & Vision LLM captioning.' },
+                    { trap:'Learning rate too high', whyItHurts:'Burns weights into neon artifacts quickly.', howForgePreventsIt:'Safe Cosine LR starter presets guard against frying weights.' }
+                ],
+                whereToRun:'Drop your Kohya .safetensors LoRA into Haven Diffusion, ComfyUI, or Automatic1111.'
+            },
+            {
+                id:'diffusion-forge', studioId:'diffusion-forge', icon:'🔥', shortTitle:'From-Scratch Image Model', goalLabel:'Build My Own Image Model From Zero',
+                difficulty:'Intermediate · Guided', estimatedTime:'1–3 hrs focused domain',
+                outputArtifact:'Clean-Room HavenBundle + GGUF v3 Image Weights',
+                whatYouBuild:'Train a 100% clean-room image diffusion model from randomly initialized weights — your own KL-VAE, text bridge, and Rectified Flow DiT trained strictly on your data.',
+                dataRecipe:{ headline:'200+ clean captioned images for a focused domain', formats:'.png, .jpg, .webp paired with captions', sweetSpot:'One clear domain first: sprites, icons, landscapes, textures, or renders', avoid:'Tiny thumbnails (<256px), uncurated dumps, or starting at 1024px on day 1' },
+                starterPreset:{ name:'First Clean-Room Domain Model (4-ch VAE + DiT)', summary:'256px→512px Progressive · .dflat FP16 Latent Cache · CUDA / Vulkan / AVX2' },
+                steps:[
+                    { stepNumber:1, title:'Install & Launch Diffusion Forge', summary:'Install from Ash Forge Hub with 20+ GB workspace space.', proTip:'Native CUDA, Vulkan SPIR-V, and AVX2 kernels with zero Python setup.' },
+                    { stepNumber:2, title:'Curate & Caption a Focused Domain', summary:'Gather 200+ consistent images and run built-in WD14 ONNX captioning.', proTip:'A focused domain validates the full loop fast and looks great early.' },
+                    { stepNumber:3, title:'Train KL-VAE & .dflat FP16 Cache', summary:'Train your visual compressor and pre-cache FP16 latents to disk.', proTip:'.dflat caching removes image decode overhead and accelerates DiT training.' },
+                    { stepNumber:4, title:'Train Rectified Flow DiT Weights', summary:'Start at 256px to watch shapes emerge from noise, then step up to 512px.', proTip:'Live preview galleries let you see convergence step by step.' },
+                    { stepNumber:5, title:'Export HavenBundle & GGUF v3', summary:'Package VAE + Text Encoder + DiT into one clean-room offline model.', proTip:'Certify your exported GGUF in Arena Forge before publishing.' }
+                ],
+                commonMistakes:[
+                    { trap:'Starting at 1024px on day 1', whyItHurts:'16× slower feedback while learning.', howForgePreventsIt:'Progressive 256px → 512px workflow validates quickly.' },
+                    { trap:'Skipping .dflat latent caching', whyItHurts:'Wastes GPU cycles re-encoding raw PNGs every epoch.', howForgePreventsIt:'Built-in 1-click .dflat FP16 latent cache.' },
+                    { trap:'Using only 15 images for a base model', whyItHurts:'Not enough variety to learn geometry from scratch.', howForgePreventsIt:'Ash Forge guides tiny sets to LoRA Forge and larger sets here.' }
+                ],
+                whereToRun:'Run your clean-room model locally in Haven Diffusion or inspect tensors in Mind Forge.'
+            },
+            {
+                id:'mind-forge', studioId:'mind-forge', icon:'🧠', shortTitle:'First Custom LLM Weights', goalLabel:'Craft, Merge & Quantize My Own LLM',
+                difficulty:'Beginner to Pro', estimatedTime:'5–20 min · CPU or GPU',
+                outputArtifact:'Custom GGUF / SafeTensors LLM + Verified Chat Template',
+                whatYouBuild:'Open 400+ GB checkpoints in <309ms with zero-copy memory mapping, inspect every tensor, SLERP-merge compatible models, fix chat templates, and quantize for home hardware.',
+                dataRecipe:{ headline:'Any .gguf, .safetensors, or .onnx checkpoint (start 1B–8B)', formats:'.gguf, .safetensors, .onnx opened via zero-copy MemoryMappedFile', sweetSpot:'Start with a 1B–8B model so merging and quantization finishes in minutes', avoid:'Merging mismatched architectures or quantizing tiny 1B models down to 2-bit' },
+                starterPreset:{ name:'First Custom LLM (Inspect → Template → Q8_0 / Q4_K_M)', summary:'Zero-Copy Inspector · Safe SLERP Merge · Jinja2 Chat Template · GGUF Export' },
+                steps:[
+                    { stepNumber:1, title:'Install & Open Mind Forge', summary:'Zero-Python install directly from Ash Forge Hub.', proTip:'Zero-copy mapping inspects huge models without filling your RAM.' },
+                    { stepNumber:2, title:'Open & Inspect Your First Checkpoint', summary:'Explore layer shapes, parameter counts, quantization types, and tokenizer.', proTip:'Seeing the actual tensor map removes all mystery from how LLMs work.' },
+                    { stepNumber:3, title:'Verify or Edit Jinja2 Chat Template', summary:'Check system prompt wrappers, stop tokens, and tool-calling markers visually.', proTip:'Broken end-of-turn tokens are the #1 cause of infinite rambling.' },
+                    { stepNumber:4, title:'SLERP Merge or Quantize Weights', summary:'Blend compatible models or compress FP16/BF16 down to Q8_0 / Q4_K_M.', proTip:'Q8_0 is near-lossless at half size; Q4_K_M fits larger models in home VRAM.' },
+                    { stepNumber:5, title:'Benchmark in Arena Forge & Serve', summary:'Run the 8-case LLM bench + blind A/B Elo in Arena Forge, then serve in haven.cpp.', proTip:'Export a Haven Certified model card for your release notes.' }
+                ],
+                commonMistakes:[
+                    { trap:'Broken chat template / stop token', whyItHurts:'Even great weights ramble endlessly if prompt tokens mismatch.', howForgePreventsIt:'Visual Jinja2 template editor sits right beside model metadata.' },
+                    { trap:'Merging different architectures', whyItHurts:'SLERP requires identical layer counts and tensor shapes.', howForgePreventsIt:'Mind Forge validates tensor shapes before writing bytes.' },
+                    { trap:'Over-quantizing tiny models to 2-bit', whyItHurts:'Small 1B–3B models lose reasoning sharply below 4-bit.', howForgePreventsIt:'Clear presets highlight Q8_0 and Q4_K_M sweet spots.' }
+                ],
+                whereToRun:'Serve your custom GGUF natively in haven.cpp, Haven Server, Ollama, or llama.cpp.'
+            }
+        ];
+
+        let activeTracks = DEFAULT_TRACKS, activeTrackId = 'vocal-forge';
+        const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+        function render() {
+            const picker = document.getElementById('af-goal-picker');
+            if (!picker) return;
+            picker.innerHTML = activeTracks.map(t => `<button class="goal-btn ${t.id===activeTrackId?'active':''}" data-track="${esc(t.id)}" role="tab"><div class="goal-btn-top"><span class="goal-icon">${esc(t.icon)}</span><span class="ver-pill" style="font-size:0.66rem;">${esc((t.difficulty||'').replace(' (Step-by-Step Guided)',' · Guided'))}</span></div><span class="goal-title">${esc(t.shortTitle)}</span><span class="goal-meta">${esc(t.estimatedTime)}</span></button>`).join('');
+            picker.querySelectorAll('.goal-btn').forEach(b => b.addEventListener('click', () => { activeTrackId = b.dataset.track; render(); }));
+            const t = activeTracks.find(x => x.id === activeTrackId) || activeTracks[0];
+            document.getElementById('af-playbook-top').innerHTML = `<div><div style="display:flex;align-items:center;gap:0.65rem;margin-bottom:0.25rem;"><span style="font-size:1.75rem;">${esc(t.icon)}</span><h3 style="font-size:1.42rem;font-weight:800;">${esc(t.goalLabel)}</h3></div><div style="font-size:0.88rem;color:var(--secondary-light);font-weight:600;">Studio: <a href="/${esc(t.studioId)}/" style="color:#fff;text-decoration:underline;">${esc(t.studioId)}</a> · ${esc(t.estimatedTime)} · Output: ${esc(t.outputArtifact)}</div></div><span class="ver-pill green">${esc(t.difficulty)}</span>`;
+            document.getElementById('af-playbook-left').innerHTML = `<div class="guide-subcard"><span class="guide-kicker" style="color:var(--primary-light);">What You'll Actually Build</span><p style="font-size:0.92rem;color:#e2e8f0;">${esc(t.whatYouBuild)}</p></div><div class="guide-subcard"><span class="guide-kicker">Data Recipe · What to Gather</span><div style="font-size:1rem;font-weight:700;margin-bottom:0.45rem;">${esc(t.dataRecipe.headline)}</div><div style="font-size:0.85rem;color:var(--text-secondary);margin-bottom:0.35rem;"><strong style="color:#e2e8f0;">Formats:</strong> ${esc(t.dataRecipe.formats)}</div><div style="font-size:0.85rem;color:var(--emerald-light);margin-bottom:0.35rem;"><strong>Sweet Spot:</strong> ${esc(t.dataRecipe.sweetSpot)}</div><div style="font-size:0.84rem;color:#fda4af;"><strong>Avoid:</strong> ${esc(t.dataRecipe.avoid)}</div></div><div class="guide-subcard" style="border-color:rgba(16,185,129,0.28);background:rgba(16,185,129,0.06);"><span class="guide-kicker" style="color:var(--emerald-light);">Safe First-Run Starter Preset</span><div style="font-size:0.94rem;font-weight:700;margin-bottom:0.25rem;">${esc(t.starterPreset.name)}</div><div style="font-family:var(--font-code);font-size:0.78rem;color:var(--text-secondary);">${esc(t.starterPreset.summary)}</div></div>`;
+            document.getElementById('af-playbook-right').innerHTML = `<span class="guide-kicker" style="color:var(--primary-light);margin-bottom:0.65rem;">5 Clear Steps From Zero to Portable Weights</span><ol class="step-list">${(t.steps||[]).map(st => `<li class="step-row"><div class="step-num">${st.stepNumber}</div><div><h4>${esc(st.title)}</h4><p>${esc(st.summary)}</p><div class="tip">💡 Tip: ${esc(st.proTip)}</div></div></li>`).join('')}</ol>`;
+            document.getElementById('af-playbook-traps').innerHTML = (t.commonMistakes||[]).map(m => `<div class="trap-box"><strong>⚠️ Trap: ${esc(m.trap)}</strong><div class="why">${esc(m.whyItHurts)}</div><div class="fix">🛡️ ${esc(m.howForgePreventsIt)}</div></div>`).join('');
+            document.getElementById('af-playbook-where').innerHTML = `🚀 <strong>Where Your Weights Run:</strong> ${esc(t.whereToRun)}`;
+        }
+        render();
+        fetch('https://raw.githubusercontent.com/ash-forge/ash-forge/main/guides.json').then(r => r.ok ? r.json() : null).then(d => { if (d && Array.isArray(d.tracks) && d.tracks.length >= 4) { activeTracks = d.tracks; render(); } }).catch(() => {});
+    })();
+    </script>
+    <script src="/assets/site.js" defer></script>
+    <script src="/assets/release-sync.js" defer></script>
+</body>
+</html>

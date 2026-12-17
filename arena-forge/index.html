@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arena Forge — Blind A/B Elo Arena, Deterministic Bench &amp; Haven Certifier | Ash Forge</title>
+    <meta name="description" content="The evaluation &amp; certification bookend of Ash Forge. Pit any two models or forged outputs anonymously side-by-side (Text/LLM, Audio, Video, Image) with cryptographic 50/50 slot randomization, Bradley-Terry MLE + Elo (±95% CI) leaderboards, an 8-case deterministic LLM benchmark suite, deep Zero-NaN GGUF/SafeTensors/WAV auditing, and publication-ready Haven Certified model cards.">
+    <meta name="theme-color" content="#EAB308">
+    <link rel="canonical" href="https://ash-forge.com/arena-forge/">
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Ash Forge">
+    <meta property="og:url" content="https://ash-forge.com/arena-forge/">
+    <meta property="og:title" content="⚔️ Arena Forge — Blind A/B Elo Arena, Deterministic Bench &amp; Haven Certifier">
+    <meta property="og:description" content="The evaluation &amp; certification bookend of Ash Forge. Pit any two models or forged outputs anonymously side-by-side (Text/LLM, Audio, Video, Image) with cryptographic 50/50 slot randomization, Bradley-Terry MLE + Elo (±95% CI) leaderboards, an 8-case deterministic LLM benchmark suite, deep Zero-NaN GGUF/SafeTensors/WAV auditing, and publication-ready Haven Certified model cards.">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/assets/site.css">
+</head>
+<body>
+    <div class="grid-bg"></div>
+    <div class="glow-orb" style="top:-8%;right:-10%;background:radial-gradient(circle,#EAB30822,transparent 70%);"></div>
+
+    <header>
+        <div class="container">
+            <nav>
+                <a href="/" class="logo">
+                    <img src="/favicon.svg" alt="" class="logo-mark" width="30" height="30">
+                    Ash Forge <span>/ Arena Forge</span>
+                </a>
+                <div class="nav-links" id="nav-links">
+                    <a href="/#studios">All 10 Studios</a>
+                    <a href="/guides/">Builder Guides</a>
+                    <a href="/ecosystem/">Haven Runtime</a>
+                    <a href="https://grey-liquid.com/foundry.html#arena-forge" target="_blank">Tech Specs ↗</a>
+                    <a href="https://github.com/ash-forge/arena-forge" class="btn-nav" target="_blank">GitHub ↗</a>
+                </div>
+                <button class="menu-toggle" id="menu-toggle" aria-label="Toggle Menu">☰</button>
+            </nav>
+        </div>
+    </header>
+
+    <section class="page-hero">
+        <div class="container">
+            <a href="https://github.com/ash-forge/arena-forge/releases/latest" target="_blank" data-gh-link="ash-forge/arena-forge" data-gh-asset="release" class="hero-tag" style="border-color:#EAB30866;">
+                <span class="pulse-dot" style="background:#EAB308;box-shadow:0 0 10px #EAB308;"></span>
+                <span data-gh-version="ash-forge/arena-forge" data-gh-template="Arena Forge {ver} · Zero-NuGet .NET 10 · Port 18980 ↗">Arena Forge v0.1.0 · Zero-NuGet .NET 10 · Port 18980 ↗</span>
+            </a>
+            <h1>⚔️ Arena Forge</h1>
+            <p style="font-size:1.2rem;font-weight:700;color:#EAB308;margin-bottom:0.8rem;">Blind A/B Elo Arena, Deterministic Bench &amp; Haven Certifier</p>
+            <p class="hero-desc">The evaluation &amp; certification bookend of Ash Forge. Pit any two models or forged outputs anonymously side-by-side (Text/LLM, Audio, Video, Image) with cryptographic 50/50 slot randomization, Bradley-Terry MLE + Elo (±95% CI) leaderboards, an 8-case deterministic LLM benchmark suite, deep Zero-NaN GGUF/SafeTensors/WAV auditing, and publication-ready Haven Certified model cards.</p>
+            <div class="cta-group">
+                <a href="https://github.com/ash-forge/arena-forge/releases/latest" target="_blank" data-gh-link="ash-forge/arena-forge" data-gh-asset="win-zip" data-gh-template="⬇ Download Windows ({ver}{size})" class="btn btn-glow">⬇ Download Windows (v0.1.0)</a>
+                <a href="https://github.com/ash-forge/arena-forge/releases/latest" target="_blank" data-gh-link="ash-forge/arena-forge" data-gh-asset="linux-zip" data-gh-template="🐧 Linux x64 ({ver}{size})" class="btn btn-outline">🐧 Linux x64 (v0.1.0)</a>
+                <a href="https://github.com/ash-forge/arena-forge" target="_blank" class="btn btn-outline">GitHub Repo ↗</a>
+                
+            </div>
+            <div class="metrics-strip" style="margin-top:2rem;">
+                <div class="metric-box"><div class="metric-val" style="font-size:1.25rem;">Blind A/B Elo + BT</div><div class="metric-lbl">Arena Forge</div></div>
+<div class="metric-box"><div class="metric-val" style="font-size:1.25rem;">8-Case LLM Bench</div><div class="metric-lbl">Arena Forge</div></div>
+<div class="metric-box"><div class="metric-val" style="font-size:1.25rem;">Zero-NaN Certifier</div><div class="metric-lbl">Arena Forge</div></div>
+<div class="metric-box"><div class="metric-val" style="font-size:1.25rem;">Port :18980</div><div class="metric-lbl">Arena Forge</div></div>
+            </div>
+        </div>
+    </section>
+
+    <section class="ecosystem" style="padding-top:1.5rem;">
+        <div class="container">
+            <div class="section-header" style="margin-bottom:2rem;">
+                <span class="section-eyebrow">Core Engineering Capabilities</span>
+                <h2>What Arena Forge Delivers Locally</h2>
+            </div>
+            <div class="grid-3" style="margin-bottom:3.5rem;">
+                <article class="card"><div><h3>⚔️ Cryptographic Blind A/B Arena</h3><p style="margin-bottom:0;">Randomizes Left/Right slots with RandomNumberGenerator and redacts model IDs &amp; filenames (/api/media/{id}/a) over the wire until vote reveal.</p></div></article>
+<article class="card"><div><h3>🏆 Bradley-Terry MLE + Fisher-Info ±95% CI</h3><p style="margin-bottom:0;">Computes sequential dynamic-K Elo alongside iterative Hunter-MM Bradley-Terry ratings &amp; 95% confidence intervals persisted in matches.jsonl.</p></div></article>
+<article class="card"><div><h3>🛡️ Zero-NaN Weight/WAV Certifier &amp; Model Cards</h3><p style="margin-bottom:0;">Auto-discovers ~/HavenSuite weights, deep-scans GGUF v3/SafeTensors/48 kHz WAVs + SHA-256, and exports Haven Certified Markdown &amp; JSON cards.</p></div></article>
+            </div>
+
+            <div class="playbook-grid">
+                <div>
+                    <span class="section-eyebrow">Workflow</span>
+                    <h2 style="font-size:1.65rem;font-weight:800;margin-bottom:1.1rem;">How It Works</h2>
+                    <ol class="step-list">
+                        <li class="step-row"><div class="step-num">1</div><div><p style="color:var(--text-primary);font-size:0.94rem;">Auto-probe your live local haven.cpp (:11436) / Ollama endpoint or discover forged weights across ~/HavenSuite.</p></div></li>
+<li class="step-row"><div class="step-num">2</div><div><p style="color:var(--text-primary);font-size:0.94rem;">Run blind side-by-side A/B battles across Text, Audio, Video, or Image and cast votes to reveal identities &amp; Elo deltas.</p></div></li>
+<li class="step-row"><div class="step-num">3</div><div><p style="color:var(--text-primary);font-size:0.94rem;">Run the 8-case deterministic LLM benchmark suite (JSON, math, constraints, C# code, TTFT ms, tok/s) and deep GGUF/WAV scans.</p></div></li>
+<li class="step-row"><div class="step-num">4</div><div><p style="color:var(--text-primary);font-size:0.94rem;">Export a SHA-256 stamped Haven Certified Markdown &amp; JSON benchmark card ready for GitHub Releases or HuggingFace.</p></div></li>
+                    </ol>
+                </div>
+                <div>
+                    <span class="section-eyebrow">Quick Launch &amp; CLI</span>
+                    <h2 style="font-size:1.65rem;font-weight:800;margin-bottom:1.1rem;">Run Desktop, Web, or Headless</h2>
+                    <div class="terminal">
+                        <div class="terminal-header">
+                            <div class="terminal-dots"><div class="dot dot-red"></div><div class="dot dot-yellow"></div><div class="dot dot-green"></div><div class="terminal-title">arena-forge · Port 18980 · AGPLv3 / Commercial</div></div>
+                            <button class="copy-btn" data-copy="code-studio">Copy</button>
+                        </div>
+                        <div class="terminal-body"><pre id="code-studio" class="terminal-output"># Launch Arena Forge Desktop Studio or Gold Web Workbench (:18980)
+ArenaForge.exe
+arena-forge serve --host 127.0.0.1 --port 18980
+
+# Certify a forged GGUF/WAV file or run the 8-case LLM benchmark from CLI
+arena-forge certify --file ./my_model_q8_0.gguf
+arena-forge bench-llm --endpoint http://127.0.0.1:11436</pre></div>
+                    </div>
+                </div>
+            </div>
+
+            <div style="margin-top:3.5rem;padding-top:2rem;border-top:1px solid var(--border);">
+                <span class="section-eyebrow">Explore All 10 Ash Forge Studios</span>
+                <div class="studio-strip">
+                    <a href="/data-forge/" class="studio-chip">🗄️ Data Forge</a>
+<a href="/mind-forge/" class="studio-chip">🧠 Mind Forge</a>
+<a href="/diffusion-forge/" class="studio-chip">🔥 Diffusion Forge</a>
+<a href="/lora-forge/" class="studio-chip">🧪 LoRA Forge</a>
+<a href="/vocal-forge/" class="studio-chip">🎙️ Vocal Forge</a>
+<a href="/musical-forge/" class="studio-chip">🎵 Musical Forge</a>
+<a href="/video-forge/" class="studio-chip">🎬 Video Forge</a>
+<a href="/mesh-forge/" class="studio-chip">🧊 Mesh Forge</a>
+<a href="/avatar-forge/" class="studio-chip">🧍 Avatar Forge</a>
+<a href="/arena-forge/" class="studio-chip current">⚔️ Arena Forge</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <a href="/" class="footer-logo">Ash Forge</a>
+            <div class="social-links">
+                <a href="/">Home</a>
+                <a href="/guides/">Builder Guides</a>
+                <a href="/ecosystem/">Haven Runtime</a>
+                <a href="https://github.com/ash-forge/arena-forge" target="_blank">Arena Forge GitHub ↗</a>
+                <a href="https://grey-liquid.com/foundry.html" target="_blank">Grey Liquid Specs ↗</a>
+                <a href="https://discord.gg/DCYC2fFQQ6" target="_blank">Discord</a>
+            </div>
+            
+            <p class="copyright" style="margin-top:0.8rem;">&copy; 2026 Ash Forge &middot; Barrer Software. Licensed under AGPLv3 / Commercial.</p>
+        </div>
+    </footer>
+
+    <script src="/assets/site.js" defer></script>
+    <script src="/assets/release-sync.js" defer></script>
+</body>
+</html>
