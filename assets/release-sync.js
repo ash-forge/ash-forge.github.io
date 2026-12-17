@@ -10,6 +10,7 @@
     'portable-zip': (name) => /portable\.zip$/i.test(name),
     'apk': (name) => /\.apk$/i.test(name),
     'win-zip': (name) => /win-x64\.zip$/i.test(name),
+    'linux-zip': (name) => /linux-x64\.zip$/i.test(name),
     'linux-tar': (name) => /linux-x64\.tar\.gz$/i.test(name),
     'linux-deb': (name) => /_amd64\.deb$/i.test(name),
     'linux-rpm': (name) => /\.x86_64\.rpm$/i.test(name),
